@@ -7,7 +7,7 @@ The original frozen scores, first experiment and final replay each use the same 
 | U1 | 78.57 | 85.71 | 78.57 | 65.00 / 65.00 | baseline |
 | U2 | 92.86 | 92.86 | 92.86 | 65.00 / 65.00 | baseline |
 | U7 | 85.71 | 92.86 | 92.86 | 65.00 / 65.00 | final replay |
-| A1 | 100.00 | 64.29 | 85.71 | 65.00 / 65.00 | final replay |
+| A1 | 100.00 | 92.86 (corrected viewport) | 85.71 | 65.00 / 65.00 | final replay |
 | A3 | 92.86 | 92.86 | 85.71 | 65.00 / 65.00 | baseline |
 | A4 | 92.86 | 92.86 | 92.86 | 65.00 / 65.00 | baseline |
 | A5 | 85.71 | 85.71 | 85.71 | 65.00 / 65.00 | final replay |
