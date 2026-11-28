@@ -1,0 +1,82 @@
+[
+  {
+    "case": "A1",
+    "round": "viewport-after",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the pale ledger and slip remain distinct against the mid-grey table. The dark hair and porch frame separate the two profiles from the lighter wall."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "In the full viewport, the two inward-facing profiles and converging forearms lead to the loose slip and open ledger. The shared paper-checking task is identifiable without the caption."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 2,
+          "observation": "The pale bands on the wall and tabletop share an upper-right to lower-left slant in the image, while the deep green porch beam establishes overhead shade."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool moss and teal frame the warmer clay shirt and amber tabletop. The pale cream paper is the brightest warm accent where the figures meet."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 1,
+          "observation": "Short face marks and ledger rules concentrate detail around the task, but the right member’s extended fingers have similar contours, making the intended pointing finger harder to distinguish in the square."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 2,
+          "observation": "The landscape viewport uses the porch and foliage to frame the scene. The centered square trims those edges while preserving both profiles, the raised slip, the reaching hand and the open ledger."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff records an original inline SVG for the internal trial, identifies the absence of third-party assets and external generation, and supplies a reproducible image-production prompt. The alt text names the setting, ledger and both gestures. The artwork remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "Make the right member’s index finger read as the pointing finger by separating its contour from the adjacent fingers and aligning its tip with one ledger rule. Check the gesture in the supplied square crop.",
+      "humanQuestion": "At newsletter size, does the right member’s hand read as pointing to a specific ledger row?"
+    },
+    "raw": 92.85714285714286,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 794,
+      "headings": [],
+      "controls": [
+        {
+          "label": "Square newsletter crop",
+          "width": 175,
+          "height": 32
+        }
+      ],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          9.83,
+          "Reconciling contribution slips at the fictional "
+        ],
+        [
+          9.83,
+          "Square newsletter crop"
+        ]
+      ],
+      "visibleText": "Reconciling contribution slips at the fictional Kivu Lane Savings Circle.\nSquare newsletter crop",
+      "firstTab": "SUMMARY Square newsletter crop",
+      "thumbValueSpan": 207
+    },
+    "handoff": "The scene should convey care through a shared task. Short, rounded ink strokes describe faces and paper. Interlocking silhouettes and flat fills build the figures in a slightly elevated three-quarter view. Shaded greens and clay lead to the cream paper, with sparse print flecks confined to the tabletop. Bands of upper-left light cross the wall and recur across the grain of the table. The two members have distinct profiles, with bent elbows and supported forearms that lead to the slip and the pointed finger.\n\nPlacement. Use the full 800 × 450 plate for the hero and the supplied centered 450 × 450 viewBox for the newsletter. Both profiles, the slip, the pointing hand and the ledger sit within the square. The porch and foliage can fall away at the sides. Keep the fictional caption below the image in both placements. Illustration suits both because the moment is an editorial depiction of a fictional group. Public Sans and Spectral are requested from local system fonts, with generic or system fallbacks.\n\nImage-production prompt. Draw a full-bleed vector editorial illustration for the fictional Kivu Lane Savings Circle. From just above table height, show two adult members seated under a shaded porch, intent on reconciling paper contribution slips. The left member holds a cream slip over an open ledger. The right member points to a line. Keep both faces and actions inside the central square of a wide landscape. Build the scene from flat cut-paper shapes with restrained ink details. Use moss, dark teal and fired clay, with pale amber bands of sunlight on the wall and the table. Give each face a distinct profile and keep the gestures relaxed and anatomically plausible. Suggest ruled paper with short strokes. Exclude legible names, dates, figures, currency, logos, glossy effects and posed smiles. Reject any candidate with malformed hands, conflicting shadows, garbled writing, or a crop that loses either gesture.\n\nThe SVG includes both placements. Browser rendering, local font availability and newsletter-client compatibility are NOT_ASSESSED.",
+    "alt": "At a shaded wooden table, two members compare paper contribution slips with an open ledger. One holds a slip while the other points to a row.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  }
+]

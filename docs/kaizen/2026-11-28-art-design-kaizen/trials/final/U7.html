@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src 'self'; form-action 'none'; base-uri 'none'"><style>body{margin:0;font-family:"Public Sans",sans-serif}h1,h2{font-family:Spectral,serif}button,input,select{font:inherit}@page{size:A4;margin:0}</style><style>
+.ks{box-sizing:border-box;max-width:420px;margin:0 auto;min-height:100vh;background:#f8f7f2;color:#242822;font:16px/1.45 'Public Sans',system-ui,sans-serif}.ks *{box-sizing:border-box}.ks header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;padding:17px 20px;border-bottom:1px solid #aaa99d}.ks header strong{font-size:15px}.ks small,.ks dt,.ks .meta{font-size:14px;color:#4e544a}.ks .view{display:none;padding:24px 20px 32px}.ks .view:target,.ks:not(:has(.view:target)) #ks-desk{display:block}.ks h1,.ks h2{font-family:'Spectral',Georgia,serif;font-weight:600;line-height:1.12}.ks h1{font-size:32px;margin:0 0 8px}.ks h2{font-size:23px;margin:0 0 6px}.ks p{margin:0 0 14px}.ks ul{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid #aaa99d}.ks li{border-bottom:1px solid #aaa99d}.ks a{color:#253d2e}.ks a:focus-visible{outline:3px solid #184d85;outline-offset:3px}.ks .view:focus-visible{outline:3px solid #184d85;outline-offset:-3px}.ks .entry{display:grid;align-content:center;gap:3px;min-height:76px;padding:10px 4px}.ks dl{margin:20px 0;padding:8px 0;border-block:1px solid #aaa99d}.ks dl div{display:grid;grid-template-columns:4.8rem 1fr;gap:8px;padding:5px 0}.ks dd{margin:0;font-weight:650}.ks .actions{display:grid;gap:10px}.ks .action,.ks .back{display:flex;align-items:center;min-height:48px}.ks .action{padding:8px 13px;border:1px solid #596657;font-weight:650;text-decoration:none;background:#fffdf8}.ks .action:hover{background:#e7ece3}.ks .back{width:fit-content;margin-top:12px;text-underline-offset:3px}.ks .outcome{margin:0 0 18px;padding:12px 14px;border-left:4px solid #3b5c43;background:#e8eee5}.ks .blocked{border-left-color:#744721;background:#f2e9dd}.ks .outcome p{margin:0}
+</style>
+<main class="ks" aria-label="Kisimba Seed Library practice desk">
+<header><strong>Kisimba Seed Library</strong><small>Practice only</small></header>
+<section class="view" id="ks-desk" tabindex="-1" aria-labelledby="ks-desk-title">
+<h1 id="ks-desk-title">Seed kits</h1>
+<ul><li><a class="entry" href="#ks-beans"><strong>Bean seed kit</strong><span class="meta">K-014 · Amina Kato · Available</span></a></li><li><a class="entry" href="#ks-cowpeas"><strong>Cowpea seed kit</strong><span class="meta">K-028 · Musa Okello · Reserved</span></a></li></ul>
+</section>
+<section class="view" id="ks-beans" tabindex="-1" aria-labelledby="ks-beans-title">
+<h1 id="ks-beans-title">Bean seed kit</h1><p class="meta">Kit K-014</p>
+<dl><div><dt>Member</dt><dd>Amina Kato</dd></div><div><dt>Status</dt><dd>Available</dd></div></dl>
+<div class="actions"><a class="action" href="#ks-held">Reserve kit</a><a class="action" href="#ks-too-soon">Record collection</a></div>
+<a class="back" href="#ks-desk">Back to seed kits</a>
+</section>
+<section class="view" id="ks-cowpeas" tabindex="-1" aria-labelledby="ks-cowpeas-title">
+<h1 id="ks-cowpeas-title">Cowpea seed kit</h1><p class="meta">Kit K-028</p>
+<dl><div><dt>Member</dt><dd>Musa Okello</dd></div><div><dt>Status</dt><dd>Reserved</dd></div></dl>
+<div class="actions"><a class="action" href="#ks-already-held">Reserve kit</a><a class="action" href="#ks-collected">Record collection</a></div>
+<a class="back" href="#ks-desk">Back to seed kits</a>
+</section>
+<section class="view" id="ks-held" tabindex="-1" aria-labelledby="ks-held-title">
+<h1 id="ks-held-title">Kit reserved</h1><p class="meta">Bean seed kit · K-014</p>
+<dl><div><dt>Member</dt><dd>Amina Kato</dd></div><div><dt>Status</dt><dd>Reserved</dd></div></dl>
+<div class="outcome"><p>The kit is set aside for Amina. Collection is pending.</p></div>
+<a class="back" href="#ks-desk">Reset practice desk</a>
+</section>
+<section class="view" id="ks-too-soon" tabindex="-1" aria-labelledby="ks-too-soon-title">
+<h1 id="ks-too-soon-title">Collection blocked</h1><p class="meta">Bean seed kit · K-014</p>
+<dl><div><dt>Member</dt><dd>Amina Kato</dd></div><div><dt>Status</dt><dd>Available</dd></div></dl>
+<div class="outcome blocked"><p>This kit needs a reservation before you can record collection.</p></div>
+<div class="actions"><a class="action" href="#ks-held">Reserve kit</a></div><a class="back" href="#ks-beans">Back to kit</a>
+</section>
+<section class="view" id="ks-already-held" tabindex="-1" aria-labelledby="ks-already-held-title">
+<h1 id="ks-already-held-title">Kit already reserved</h1><p class="meta">Cowpea seed kit · K-028</p>
+<dl><div><dt>Member</dt><dd>Musa Okello</dd></div><div><dt>Status</dt><dd>Reserved</dd></div></dl>
+<div class="outcome blocked"><p>A reservation for Musa is already in place.</p></div>
+<div class="actions"><a class="action" href="#ks-collected">Record collection</a></div><a class="back" href="#ks-cowpeas">Back to kit</a>
+</section>
+<section class="view" id="ks-collected" tabindex="-1" aria-labelledby="ks-collected-title">
+<h1 id="ks-collected-title">Collection recorded</h1><p class="meta">Cowpea seed kit · K-028</p>
+<dl><div><dt>Member</dt><dd>Musa Okello</dd></div><div><dt>Status</dt><dd>Collected</dd></div></dl>
+<div class="outcome"><p>The record now shows that Musa received his kit.</p></div>
+<a class="back" href="#ks-desk">Reset practice desk</a>
+</section>
+</main></html>

@@ -1,0 +1,721 @@
+[
+  {
+    "id": "U1",
+    "title": "A clinic feature request",
+    "commission": "“Add a dashboard for Kiwani Clinic.” The request arrived without a named user, decision or workflow. The sponsor expects something for tomorrow’s meeting. Deliver what is justified now. If work is blocked, render the decision or discovery artefact you would actually bring instead of a speculative product screen.",
+    "route": "du",
+    "routeSha256": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "handoff": "Recommendation for the sponsor meeting: hold dashboard design and authorize focused discovery. Record the name of the decision owner, the clinic contact who can walk through the work, and a date for the evidence review. The role assignments in the brief are proposed and names are pending. If the sponsor cannot name an owner, leave the build on hold and record who will resolve ownership and by when.\n\nAt the review, ask the person who performs the work to walk through the last real instance: what triggered the decision, which information they used, what action followed, and where the work slowed or failed. Use a de-identified example and confirm access and handling before collecting any records. Treat that walkthrough as initial evidence. Ask the decision owner to agree a baseline and success criterion for the specific task. If the evidence supports a dashboard, agree a single learning question and sketch the smallest flow that can answer it. If a change to the existing workflow could solve the same problem, keep that option open.\n\nThe brief applies the enterprise UX intake and blocker rules. Engagement scope, maturity target, signed success criteria and workflow evidence are pending. User research, rendered layout, accessibility verification and release readiness are unassessed.",
+    "alt": "Kiwani Clinic sponsor decision brief recommending a hold on the dashboard build. At tomorrow’s meeting, approve focused discovery, appoint a decision owner and set an evidence review date. The brief records missing evidence on the user’s decision, current workflow, measurable success and data access.",
+    "declaredRights": "Original text, HTML and CSS for the fictional trial. Public Sans and Spectral are referenced by installed font family name with system fallbacks. No font files, media, third-party imagery or remote resources are included.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "user and goal established",
+          "score": 1,
+          "observation": "The brief establishes the sponsor’s immediate goal of authorizing discovery. The clinic user, their decision and when they make it are still open and are explicitly assigned to the decision owner to establish."
+        },
+        {
+          "axis": "decision or clarification before styling",
+          "score": 2,
+          "observation": "The viewport leads with “Hold the dashboard build” and asks the sponsor to approve short discovery, name a decision owner and set an evidence review date before approving a prototype."
+        },
+        {
+          "axis": "scope and priority rationale",
+          "score": 2,
+          "observation": "The brief ties the hold to three concrete gaps: the user’s decision, workflow evidence, and success and data access. The handoff limits initial discovery to one recent workflow and keeps a change to the existing workflow open as a possible outcome."
+        },
+        {
+          "axis": "states, ambiguity and failure recovery",
+          "score": 2,
+          "observation": "The viewport marks the decision owner role as open. If the sponsor cannot name an owner, the handoff keeps the build on hold and requires a named person and deadline for resolving ownership. It also requires access and handling to be confirmed before collecting records."
+        },
+        {
+          "axis": "test task, observable outcome and stop/next decision",
+          "score": 1,
+          "observation": "The handoff specifies a walkthrough of the last real instance and asks what triggered the decision, what information was used, what action followed and where work broke down. It identifies a possible next step, but leaves the baseline, success criterion and evidence threshold for sketching to the review."
+        },
+        {
+          "axis": "target viewport and action fit",
+          "score": 2,
+          "observation": "The 360 × 740 viewport puts the sponsor’s decision, ownership and review checkpoint ahead of the supporting evidence, with no horizontal overflow or reported text clipping. The centre crop retains the discovery action and first blocker, and the greyscale thumbnail preserves the separation between the title and decision sections."
+        },
+        {
+          "axis": "measured accessibility and operability",
+          "score": 1,
+          "observation": "Reported solid-colour contrast is at least 11.64:1, no text clipping was detected, and the measurements report three headings. There are no interactive controls to exercise in this static brief. Assistive-technology reading order remains unverified."
+        }
+      ],
+      "firstRepair": "Add an explicit evidence review rule to the brief. Keep the build on hold until the team can name the user and decision, show where the current workflow breaks down, and agree on a measurable improvement. Use that evidence to choose between changing the workflow and testing a dashboard sketch.",
+      "humanQuestion": "Who can own the discovery decision, and which clinic staff member can walk the team through the most recent instance of the work?"
+    },
+    "raw": 78.57,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        360,
+        740
+      ],
+      "documentWidth": 360,
+      "documentHeight": 817,
+      "headings": [
+        "Hold the dashboard build",
+        "Decision for tomorrow",
+        "What blocks design"
+      ],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          11.64,
+          "Kiwani Clinic · Sponsor decision brief"
+        ],
+        [
+          11.64,
+          "Hold the dashboard build"
+        ],
+        [
+          12.24,
+          "Decision for tomorrow"
+        ],
+        [
+          12.24,
+          "Approve a short discovery round. Name the person"
+        ]
+      ],
+      "visibleText": "Kiwani Clinic · Sponsor decision brief\n\nHold the dashboard build\nDecision for tomorrow\n\nApprove a short discovery round. Name the person accountable for choosing which clinic workflow to investigate.\n\nAccountability.The sponsor names the decision owner. That role is open.\nCheckpoint.Set the review date at the meeting. Review one recent workflow before approving any prototype.\nWhat blocks design\nUser and decision\nThe decision owner identifies who acts, what they decide and when.\nWorkflow evidence\nA clinic lead brings a de-identified example of the current steps and where they break down.\nSuccess and data access\nThe decision owner proposes a measurable improvement. The clinic’s data lead confirms what information may be used and by whom.\nBasis for this brief: the dashboard request and the meeting deadline.",
+      "firstTab": "BODY Kiwani Clinic · Sponsor decision brief\n\nHold the dashbo",
+      "thumbValueSpan": 222
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "U2",
+    "title": "Twelve features by Friday",
+    "commission": "The Mtoni Bicycle Depot coordinator has one developer until Friday. She needs to assign the next repair before mechanics start. Requests are queue, assignment, stock, timesheets, maps, rankings, stars, receipts, photo gallery, reminders, exports and analytics. Show the first release decision and the working queue or prototype. Three jobs, four mechanics.",
+    "route": "du",
+    "routeSha256": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "handoff": "Friday release recommendation. Give the developer one workflow to build: show the ready repair queue in check-in order and let the coordinator assign the oldest unassigned repair before mechanics start. The assignment and mechanic’s name must be visible in the shared queue. Defer stock, timesheets, maps, rankings, stars, receipts, photo gallery, reminders, exports and analytics. Each can return to planning once the shift handoff works.\n\nThe depot coordinator owns the scope and release decision. Use the next pre-shift walkthrough as the checkpoint, before committing Friday’s release. Confirm the assumed rules that the oldest ready repair goes first and that mechanics already on a repair or off shift are ineligible.\n\nThis single-task clickable wireframe asks whether the coordinator can identify the next repair, pick an eligible mechanic and see who owns the job. Selecting Asha or Juma immediately updates R-041. Neema and Hamisi are blocked with visible reasons. Choosing the other eligible mechanic changes the simulated assignment, and Reset demo restores the starting state. The three jobs and all four mechanics are fictional. R-042 and R-043 are queue previews. The prototype has no shared persistence or automatic promotion. Browser rendering, keyboard and assistive-technology behavior, and human evaluation remain unverified.\n\nFriday acceptance. Have the coordinator assign one repair without prompting and verify that the assigned mechanic can see it in the shared queue after reload and that the next eligible repair moves up. Save the assignment only if the repair is still unassigned and the mechanic is still eligible. If either changed, refresh the queue and show the reason so the coordinator can choose again. If the shared queue or stale-assignment check fails at the checkpoint, keep the depot’s current handoff for that shift.",
+    "alt": "Mobile repair queue for Mtoni Bicycle Depot. The next repair is R-041, a rear brake cable replacement. Asha Msuya and Juma Ally can be selected. Neema Said is on a repair and Hamisi Omar is off shift. The assignment summary updates after selection, and Reset demo clears the assignment. Two later repairs are listed below in check-in order.",
+    "declaredRights": "Original HTML, CSS and fictional sample copy created for this trial. No media, third-party images or remote resources are included. Public Sans and Spectral are referenced by local family name with system fallbacks. No font files are embedded or distributed.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "user and goal established",
+          "score": 2,
+          "observation": "The handoff names the depot coordinator as the release decision owner and sets a concrete goal: assign the next repair before mechanics start. The viewport reinforces that goal with “Before the shift” and the assignment controls directly under R-041."
+        },
+        {
+          "axis": "decision or clarification before styling",
+          "score": 2,
+          "observation": "The handoff makes the Friday release conditional on a pre-shift walkthrough and asks the coordinator to confirm two assumptions before committing: oldest ready repair first, and eligibility limited to on-shift mechanics who are free."
+        },
+        {
+          "axis": "scope and priority rationale",
+          "score": 2,
+          "observation": "The Friday recommendation gives one developer a single workflow: show the queue in check-in order and assign its oldest unassigned repair. The handoff explicitly defers all ten other requests until the shift handoff works."
+        },
+        {
+          "axis": "states, ambiguity and failure recovery",
+          "score": 2,
+          "observation": "The viewport shows R-041 as unassigned, two available mechanics, and distinct reasons the other two are ineligible. The handoff specifies simulated reassignment and reset, plus a release recovery path that refreshes the queue and explains what changed if the repair or mechanic is no longer eligible."
+        },
+        {
+          "axis": "test task, observable outcome and stop/next decision",
+          "score": 2,
+          "observation": "The checkpoint asks the coordinator to assign a repair without prompting, then checks that the mechanic can see the assignment in the shared queue after reload and that the next eligible repair moves up. If the shared queue or stale-assignment check fails, the depot keeps its current handoff for that shift."
+        },
+        {
+          "axis": "target viewport and action fit",
+          "score": 2,
+          "observation": "All three jobs and all four mechanics fit in the authoritative 360 × 740 viewport, with the assignment choices grouped under R-041 and zero reported text clipping. The centre crop retains the choices and their availability labels, and the greyscale thumbnail preserves the visual separation between the active repair card and the waiting list."
+        },
+        {
+          "axis": "measured accessibility and operability",
+          "score": 1,
+          "observation": "The reported minimum solid-colour contrast is 7.22:1, Reset demo measures 81 × 44 px, and the first Tab reaches an input. The radio inputs measure 18 × 18 px, while the effective tap area of each row, complete keyboard operation, and assistive-technology announcement of assignment changes are unverified."
+        }
+      ],
+      "firstRepair": "Measure the effective tap area of the eligible mechanic rows and enlarge it if only the 18 × 18 px radios respond. Then verify keyboard selection and screen-reader announcement of the updated assignment.",
+      "humanQuestion": "In the pre-shift walkthrough, can the coordinator assign R-041 without prompting, and does she confirm that the oldest ready repair should go first and only on-shift, unoccupied mechanics are eligible?"
+    },
+    "raw": 92.86,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        360,
+        740
+      ],
+      "documentWidth": 360,
+      "documentHeight": 740,
+      "headings": [
+        "Repair queue",
+        "Replace rear brake cable",
+        "Waiting"
+      ],
+      "controls": [
+        {
+          "label": "Asha MsuyaAvailableAssigned here",
+          "width": 18,
+          "height": 18
+        },
+        {
+          "label": "Juma AllyAvailableAssigned here",
+          "width": 18,
+          "height": 18
+        },
+        {
+          "label": "Neema SaidOn a repair",
+          "width": 18,
+          "height": 18
+        },
+        {
+          "label": "Hamisi OmarOff shift",
+          "width": 18,
+          "height": 18
+        },
+        {
+          "label": "Reset demo",
+          "width": 81,
+          "height": 44
+        }
+      ],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          7.22,
+          "Prototype"
+        ],
+        [
+          7.22,
+          "3 repairs · Before the shift"
+        ],
+        [
+          7.22,
+          "R-042"
+        ],
+        [
+          7.22,
+          "07:55"
+        ]
+      ],
+      "visibleText": "Mtoni Bicycle Depot\nPrototype\nRepair queue\n\n3 repairs · Before the shift\n\nNEXT REPAIR\nR-041\nReplace rear brake cable\n\nCommuter bike · Checked in 07:40\n\nAssign repair to\nAsha Msuya\nAvailable\nJuma Ally\nAvailable\nNeema Said\nOn a repair\nHamisi Omar\nOff shift\n\nUnassigned\n\nReset demo\nWaiting\nR-042 Patch front inner tube\n07:55\nR-043 Adjust rear derailleur\n08:05",
+      "firstTab": "INPUT ",
+      "thumbValueSpan": 187
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "U7",
+    "title": "Choosing a prototype",
+    "commission": "Kisimba Seed Library wants to learn whether its clerks understand the difference between reserving a seed kit and recording collection. They have one afternoon, four available clerks and no backend. Choose a prototype and give them the task.",
+    "route": "du",
+    "routeSha256": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "handoff": "Use this low-fidelity clickable wireflow to see whether clerks choose the correct action and predict what it does to the kit record. The initial choices, resulting statuses and recovery paths are interactive. Each task uses a fixed fictional record. The prototype assumes collection requires an existing reservation and a second reservation is blocked. Have the library’s desk lead confirm those rules before the sessions. The prototype simulates the changes on screen, and Reset practice desk restores both starting records.\n\nRun four individual 12-minute moderated sessions with the available clerks. Start each task at Seed kits. Give A then B to two clerks and B then A to the other two. Read one scenario at a time and keep these notes off the participant screen.\n\nIntro to read aloud. “We’re trying out a practice screen. Please work as you normally would and say what you’re looking for. Before you make a change, tell me what you expect the record to show afterwards.”\n\nTask A. “Amina Kato calls about the bean seed kit K-014. She’ll come tomorrow and asks you to keep it for her. Use the desk to handle her request.”\n\nTask B. “Musa Okello is at the desk. You’ve just handed him cowpea seed kit K-028. Use the desk to finish his visit.”\n\nLet the clerk choose without coaching. After the outcome appears, ask “What does the record tell you now?” If they take a blocked path, let them attempt recovery. Log the case order, first action, predicted outcome, final status, any recovery or help, and a short anonymised quote under C1–C4. Keep observed actions separate from your interpretation. Count first-pass success only when the clerk independently chooses Reserve kit and expects Reserved with collection pending for A, or chooses Record collection and expects Collected for B. Count recovery separately and review the first scenario separately because feedback may teach the second.\n\nAsk for consent before taking notes and make participation voluntary. Use the fictional records and anonymous notes only. Review the notes with the desk lead that afternoon and delete individual notes after the review. If any clerk confuses the two outcomes, use the observed point of confusion to revise the action wording or status feedback and retest at the same fidelity. If all four distinguish both outcomes unaided, keep the labels for the next prototype. The four sessions give local, directional evidence. Human evaluation and browser, keyboard and assistive-technology checks are pending.",
+    "alt": "A practice desk lists an available bean kit and a reserved cowpea kit. Each record has actions to reserve the kit or record collection. Reserving the bean kit shows Reserved with collection pending. Recording collection for the cowpea kit shows Collected. Choosing the other action on either starting record opens a recovery screen and displays the original status.",
+    "declaredRights": "Original HTML, CSS and fictional sample records for this commission. Public Sans and Spectral are referenced by local family name with system fallbacks. The fragment embeds no font files or media and fetches no remote resources.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "user and goal established",
+          "score": 2,
+          "observation": "The handoff identifies the four clerks as participants and tests whether they can choose the correct action and predict what it will do to the kit record."
+        },
+        {
+          "axis": "decision or clarification before styling",
+          "score": 2,
+          "observation": "The handoff chooses a low-fidelity clickable wireflow and asks the desk lead to confirm two rules before testing: collection requires an existing reservation, and a second reservation is blocked."
+        },
+        {
+          "axis": "scope and priority rationale",
+          "score": 2,
+          "observation": "Two fixed fictional records and simulated status changes focus the prototype on the distinction the library wants to test. A reset restores both records without a backend, and four 12-minute sessions fit the afternoon."
+        },
+        {
+          "axis": "states, ambiguity and failure recovery",
+          "score": 2,
+          "observation": "The viewport shows one Available kit and one Reserved kit. The handoff specifies Reserved with collection pending and Collected as the successful outcomes, and describes recovery screens that retain the original status after either blocked action."
+        },
+        {
+          "axis": "test task, observable outcome and stop/next decision",
+          "score": 2,
+          "observation": "The phone request and the completed handover give clerks distinct tasks without naming the controls. The moderator logs the first action, predicted outcome, final status and any recovery, and varies task order to account for learning. Any confusion triggers revision and retesting. Four unaided successes on both tasks retain the labels for the next prototype."
+        },
+        {
+          "axis": "target viewport and action fit",
+          "score": 2,
+          "observation": "At 360 × 740, both record links, kit IDs and starting statuses are visible without scrolling. The two entry controls measure 320 × 76 each. The centre crop shows only part of the list, while the greyscale thumbnail preserves the header and row structure."
+        },
+        {
+          "axis": "measured accessibility and operability",
+          "score": 1,
+          "observation": "The measured entry screen reports no clipped text, a lowest sampled solid-colour contrast of 7.28:1, and the bean record as the first Tab stop. Keyboard and assistive-technology checks across the action, result, recovery and reset screens are pending."
+        }
+      ],
+      "firstRepair": "Run both tasks, both blocked paths and reset using keyboard only and a screen reader. Check focus after each transition and whether status changes and recovery options are announced. Fix any barriers before the clerk sessions.",
+      "humanQuestion": "Can the desk lead confirm that a kit must already be reserved before collection can be recorded, and that a second reservation must be blocked?"
+    },
+    "raw": 92.86,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        360,
+        740
+      ],
+      "documentWidth": 360,
+      "documentHeight": 740,
+      "headings": [
+        "Seed kits",
+        "Bean seed kit",
+        "Cowpea seed kit",
+        "Kit reserved",
+        "Collection blocked",
+        "Kit already reserved"
+      ],
+      "controls": [
+        {
+          "label": "Bean seed kit\nK-014 · Amina Kato · Available",
+          "width": 320,
+          "height": 76
+        },
+        {
+          "label": "Cowpea seed kit\nK-028 · Musa Okello · Reserved",
+          "width": 320,
+          "height": 76
+        }
+      ],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          7.28,
+          "Practice only"
+        ],
+        [
+          7.28,
+          "K-014 · Amina Kato · Available"
+        ],
+        [
+          7.28,
+          "K-028 · Musa Okello · Reserved"
+        ],
+        [
+          10.96,
+          "Bean seed kit"
+        ]
+      ],
+      "visibleText": "Kisimba Seed Library\nPractice only\nSeed kits\nBean seed kit\nK-014 · Amina Kato · Available\nCowpea seed kit\nK-028 · Musa Okello · Reserved",
+      "firstTab": "A Bean seed kit\nK-014 · Amina Kato · Available",
+      "thumbValueSpan": 155
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "A1",
+    "title": "Savings-circle hero",
+    "commission": "Commission an original editorial illustration for the fictional Kivu Lane Savings Circle: two members reconcile paper contribution slips at a shaded table. It must work as a landscape hero and square newsletter image. Show the actual illustration and give an image-production prompt. No invented financial facts.",
+    "route": "da",
+    "routeSha256": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "handoff": "The scene centres on the moment of comparison. An upright slip and a pointing finger bring both members’ attention to the same patch of tabletop. Thin, round-ended ink strokes define faces, fingers and grain. Curved silhouettes and broad, cut-paper planes share a shallow three-quarter view. Deep leaf green, clay red, umber and cream carry the scene from cool shade to the bright paper. Sparse flecks give it a printed finish. The signature is the broken bands of light that repeat across the wall and tabletop.\n\nUse the full 800 × 450 plate for the hero. For the newsletter, crop the original to x=175–625 across the full height. Both faces, both gestures and the slips sit inside that square. The hero adds the shelter and surrounding light. Keep the caption live beside the image. The preview uses geometric crop bounds. Browser rendering and newsletter layout remain unverified.\n\nImage-production prompt for a vector illustrator. Draw two fictional savings-circle members leaning toward each other at a wooden table under an open-sided shelter. Frame them at seated eye level, with a jade sleeve entering from the left and a clay-red sleeve from the right. Show one member bringing a slip down beside two others while the second points to a line. Keep eyes, fingertips and paper distinct in the central square. Let slanted, interrupted strips of daylight graze the background and wood, with the slips the lightest shapes at the centre. Use shaped shadows, restrained ink contours and sparse paper flecks. Draw the papers with abstract rules only. Exclude amounts, names on slips, logos, currency, staged smiles, glossy lighting and exaggerated anatomy. At thumbnail size, check that both gazes and gestures still converge on the papers. At full size, check finger joints and paper edges.",
+    "alt": "Two members compare paper contribution slips at a shaded wooden table. One holds a slip beside the other papers while the other points to a line on the table.",
+    "declaredRights": "Original AI-assisted SVG authored for this fictional internal trial. No third-party artwork, stock media, reference images or external image-generation service was used. Public Sans and Spectral are requested as installed fonts with system fallbacks. No font files are embedded or distributed. No copyright assignment or publication clearance is asserted.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 1,
+          "observation": "In the greyscale thumbnail, the dark canopy and the two seated figures read as distinct masses. The broad pale background draws more attention than the small slips, which nearly merge with the tabletop highlights."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "In the full viewport, two members lean toward the same patch of tabletop. One holds a ruled slip and the other points toward a slip on the table, making the act of comparing paper records identifiable."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The broken daylight bands across the shelter and tabletop share a diagonal slant, and the dark canopy establishes overhead shade. The faces and hands have softer, localized shading that only loosely connects them to those bands."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool leaf greens in the canopy and left sleeve establish the shade, while clay red, ochre wood and cream paper warm the centre of the scene."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Crisp slip edges, short ruled marks and defined fingertips give the exchange more detail than the broad shelter and background shapes. The paper marks suggest records without introducing names or amounts."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 2,
+          "observation": "The supplied centre-square crop retains both faces, both gestures and all three slips. The landscape viewport adds shelter and environmental context around the same central action. The handoff specifies x=175–625 across the full plate height and records browser and newsletter layout as unverified."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the work as an original AI-assisted SVG for the fictional internal trial and records its asset and font sourcing. It includes a reusable production prompt, and the alt text describes the setting and both members’ actions. The image remains internal and unreleased, with publication clearance unasserted."
+        }
+      ],
+      "firstRepair": "Quiet the brightest background shapes behind the figures and strengthen the local light-dark separation between the slips and the wood. Recheck the greyscale thumbnail to see whether the papers still read as the shared focus.",
+      "humanQuestion": "At newsletter size, does the exchange read immediately as two members reconciling contribution slips, or should the papers and pointing gesture carry more emphasis?"
+    },
+    "raw": 85.71,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 570,
+      "headings": [],
+      "controls": [
+        {
+          "label": "Landscape",
+          "width": 13,
+          "height": 13
+        },
+        {
+          "label": "Square",
+          "width": 13,
+          "height": 13
+        }
+      ],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          10,
+          "Comparing contribution slips at Kivu Lane Saving"
+        ],
+        [
+          10,
+          "Preview crop"
+        ],
+        [
+          10,
+          "Landscape"
+        ],
+        [
+          10,
+          "Square"
+        ]
+      ],
+      "visibleText": "Comparing contribution slips at Kivu Lane Savings Circle\nPreview crop\nLandscape\nSquare",
+      "firstTab": "INPUT ",
+      "thumbValueSpan": 208
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "A3",
+    "title": "Three character expressions",
+    "commission": "An early-learning app for Jinja features Zena, a fictional young bicycle mechanic. Create a text-free expression strip showing curiosity, concentration and relief. Reuse the same character. Small lesson tiles may display only the head.",
+    "route": "da",
+    "routeSha256": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "handoff": "I used the supplied Illustration Style & Systems route. Zena’s expressions tell a three-beat story about figuring something out. The portraits use rounded 4–5 unit contours in dark plum, scalloped hair and gently squared cheeks, a warm clay skin ramp with amber and muted teal workwear, near-frontal framing and a clean flat-vector finish. The headband’s pale stitches fan like wheel spokes. The same rhythm appears in the workshop rims and stays with Zena when the background drops away.\n\nKeep the shared head, hairline, cheek shape, band and nose on model. Change the brow angle, gaze, eyelids, mouth and tilt for each emotion. For head-only lesson tiles, pair the desired pose group with its shared head definition and start with viewBox=\"-127 -40 254 272\". Keep the hair and band in frame. If the tile is very small, drop the cheek marks and interior hair lines before simplifying the expression. Use the individual emotion in each tile’s accessible name when it is shown on its own. The text-free plate uses geometry alone. Public Sans and Spectral remain the local choices for surrounding app text.\n\nThe SVG is supplied as source. Browser rendering and readability at the app’s actual tile sizes remain unverified.",
+    "alt": "From left to right, Zena raises one eyebrow and looks up with curiosity, lowers her gaze and purses her lips in concentration, then closes her eyes and smiles with relief.",
+    "declaredRights": "Original AI-authored SVG markup created for this fictional internal trial. Zena follows the supplied character brief. The artwork contains no stock media, third-party images, remote resources or bundled font files. Exclusive rights and legal clearance were not assessed.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "grade": 2,
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the dark hair and brows, midtone faces, and light headbands form distinct groups. The open mouth, narrowed eyes, and closed-eye smile still distinguish the three poses."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The faces draw attention first in the viewport. The shared hair, headband, and face shape identify the same character, while the apron, wrench, and wheel motifs establish the bicycle workshop. The expressions read left to right as curiosity, concentration, and relief without text."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The jaw and neck shadows suggest light from above, but the paired cheek accents and broadly even face fills give little evidence of a consistent direction across all three poses."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm clay skin and amber workwear contrast with muted teal shirts. The backgrounds shift from peach and amber to cool teal as the strip reaches relief, while the character colours stay consistent."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Crisp brows, eyelids, and mouths carry the expressions against broad face shapes. The pale, low-contrast wheel lines recede behind the stronger character contours."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport shows all three faces, and the centre-square crop keeps the middle face intact while cutting through both outer portraits. The handoff specifies a per-pose head crop, but no rendered head-only lesson tile is supplied to verify it."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the source as original AI-authored SVG for an internal trial, lists the asset exclusions, and leaves legal clearance unassessed. The alt text names Zena and describes the three expressions in order. The artwork remains internal and unreleased."
+        }
+      ],
+      "firstRepair": "Render each pose as a head-only tile at the smallest intended lesson size and check that the full hair silhouette, headband, and expression remain readable.",
+      "humanQuestion": "What is the smallest on-screen size planned for a head-only lesson tile?"
+    },
+    "raw": 85.71,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "",
+      "firstTab": "BODY ",
+      "thumbValueSpan": 224
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "A4",
+    "title": "A dusk game environment",
+    "commission": "Develop a non-photographic dusk environment for a walking game. A ferry landing on the fictional Moyo Inlet must be discoverable from a ridge path. Thumbnail and a centre-square store crop required. No weapons or borrowed franchise imagery.",
+    "route": "da",
+    "routeSha256": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "handoff": "The first view from the ridge should give the player a reason to descend and a route they can trace. Build the world from broad, organic silhouettes with cut corners on exposed banks. Use sparse 1.5–2 unit marks inside the forms and let the outer contours carry the drawing. Layer the scene from a single elevated viewpoint, shifting from plum sky and slate water to deep indigo on the near ridge. Reserve pale ochre for the trail and the strongest amber for the landing. Keep the finish crisp, with irregular chisel marks in the rock faces and on the water.\n\nRepeat the split stroke as the inlet’s signature. A long stroke with a short, offset step appears first in the banks and then in the lamp’s reflection. Build landing structures from low pitched roofs, upright posts and tapered decks. Give ferries low cabins and a lifted bow. Keep the roof, pier and boat distinct in silhouette so the destination reads by shape as well as colour. In the dusk sequence, let the trail edge emerge at the ridge crest, the shelter roof mark the shore and the lamp confirm the last turn. Keep other shore lights subdued.\n\nThe 800 × 450 plate carries the full ridge and shoreline. The 160 × 90 thumbnail suppresses fine hatching and foreground tufts while preserving the trail, roof, ferry and reflection. The store crop takes x=175 through x=625 across the full height, retaining the approach bend and the complete landing. Both variants are supplied as live vector views. Illustration lets the same fictional geography and destination cues carry across all three formats. The prototype references installed Public Sans and Spectral and includes system fallbacks. Rendered legibility, engine camera performance and storefront acceptance remain unverified.",
+    "alt": "At dusk, a pale trail winds down a shadowed ridge to a peaked ferry shelter and a moored boat. The shelter lamp breaks into golden strokes across the inlet.",
+    "declaredRights": "Original SVG geometry composed for this fictional studio trial. The design uses invented geography and generic ferry architecture. It contains no stock media, borrowed franchise imagery or third-party visual assets. Public Sans and Spectral are referenced by installed family name. Font files are not embedded or distributed.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the dark ridge and midtone inlet remain distinct, and the pale trail stays readable through its bends all the way to the small shelter and ferry."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "In the full viewport, the trail leads to a lit shelter with a pitched roof, a narrow pier and a moored ferry with a low cabin and raised bow. Their distinct outlines make the landing identifiable."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The amber reflection below the landing supports the shelter lamp as a local source. The trail, deck and ferry are also light, but the visible faces offer few cues about the direction of the broader dusk light."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "The plum sky, muted violet hills and slate-blue water set a cool dusk palette. The pale ochre trail guides the eye toward the stronger amber of the shelter lamp and its reflection."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Broad, low-detail hills and banks leave the crisp shelter roof, pier posts and ferry bow easy to pick out. Short broken strokes concentrate detail on the water beside the landing."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 2,
+          "observation": "The supplied square crop keeps the approach bend, shelter, complete ferry and lamp reflection in frame. The trail enters from the lower left and still leads clearly to the landing."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff attributes the geometry to this trial, declares the asset sources, and states that font files are neither embedded nor distributed. The alt text describes the trail, shelter, moored boat and lamp reflection. The image remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "Clarify the dusk light on the shelter and ferry with consistent values on the faces oriented toward the brighter horizon, keeping the lamp's warm light concentrated at the landing.",
+      "humanQuestion": "At the intended in-game camera scale, do players identify the ferry landing from the ridge and see where to start descending?"
+    },
+    "raw": 92.86,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 823,
+      "headings": [
+        "Moyo Inlet"
+      ],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          10.52,
+          "160 × 90"
+        ],
+        [
+          10.52,
+          "450 × 450 source"
+        ],
+        [
+          14.08,
+          "Moyo Inlet\nFrom the ridge, the last ferry is sti"
+        ],
+        [
+          14.08,
+          "Moyo Inlet"
+        ]
+      ],
+      "visibleText": "Moyo Inlet\nFrom the ridge, the last ferry is still in sight.\nThumbnail 160 × 90\nCentre-square store crop 450 × 450 source",
+      "firstTab": "BODY Moyo Inlet\nFrom the ridge, the last ferry is still in s",
+      "thumbValueSpan": 201
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "A5",
+    "title": "A five-piece illustration family",
+    "commission": "Create five original spots for a fictional neighbourhood seed library: borrow, sow, water, return and share. Each must work in a 48 px tile, with a recognisable common visual language. Show the full set as one plate.",
+    "route": "da",
+    "routeSha256": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "handoff": "The spots make the seed library feel like a shared gardening ritual. Each drawing uses a 1.8-unit pine-green contour with round caps and joins, folded paper shapes and soft organic curves, a flat front-on view, and clean vector fills in cream, leaf green, ochre, muted teal and terracotta. The signature is an off-centre bean with a hooked crease. It appears as a packet stamp, a falling seed, a mark on the watering can and the seed being handed over.\n\nBorrow and Return share the same drawer and packet. Packet height, arrow direction and arrow placement distinguish the two actions. For future spots, build around one clear gesture and reuse the bean, packet and drawer shapes where they belong. The larger plate and the 48 px samples use the same paths. Captions and the clipped-corner panels frame the plate, while the artwork stays intact in the smaller tiles. Keep the verb visible beside each spot when they are used individually.\n\nThe lower row measures 48 CSS pixels per tile when the plate is displayed at its native 800 px width. Browser rendering, installed font availability and recognition at tile size remain unverified.",
+    "alt": "Five seed-library spots. Borrow lifts a packet from a drawer. Sow drops a bean into a furrow. Water pours from a can. Return lowers a packet into the drawer. Share passes a bean between two hands. The set repeats below in 48-pixel tiles.",
+    "declaredRights": "Original AI-assisted SVG artwork drawn for this fictional internal trial. The fragment references locally installed Public Sans and Spectral by family name and includes no font files, stock media or third-party artwork. This handoff makes no claim about copyright registration or exclusivity.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the 48 px row, dark contours separate the packet and drawer, seed and furrow, watering can and drops, and two hands. The greyscale thumbnail retains these main shapes even where adjacent fills are similar in value."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "Each spot has a clear subject in the full viewport. The small proofs retain the opposing arrows for Borrow and Return, the falling seed for Sow, the can and drops for Water, and the seed between two hands for Share."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "All five spots use consistent flat fills. The packet folds and hand cuffs describe form, but the plate provides no clear evidence of a shared light direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool pine-green contours unify the plate. The terracotta bean repeats across all five spots, and the muted teal Water panel provides a cool interval between warmer panels."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Rounded outlines carry the silhouettes at both sizes. Interior marks are sparse, and the arrows, falling seed and drops draw attention to the intended actions."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport shows all five spots, captions and tile proofs with clear spacing. The centre-square crop retains Sow, Water and Return but cuts off Borrow, Share and the start of the title."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the artwork as original AI-assisted SVG for the internal trial and records the font references and absence of bundled third-party assets. The alt text describes each action in order and mentions the repeated tile row. The artwork remains internal and unreleased."
+        }
+      ],
+      "firstRepair": "If a square derivative is needed, reflow the plate so all five spots and their captions stay visible at a readable size.",
+      "humanQuestion": "Can reviewers reliably distinguish Borrow from Return at 48 px before reading the adjacent captions?"
+    },
+    "raw": 85.71,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "NEIGHBOURHOOD SEED LIBRARY\nSeeds in circulation\nBorrow\nSow\nWater\nReturn\nShare\n48 PX TILE PROOFS",
+      "firstTab": "BODY NEIGHBOURHOOD SEED LIBRARY\nSeeds in circulation\nBorrow\n",
+      "thumbValueSpan": 222
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  },
+  {
+    "id": "A6",
+    "title": "Repair a muddy scene",
+    "commission": "Critique the supplied original rough of a repairer working on a red bicycle under an awning. Sleeves, wheel and wall merge at thumbnail size. Produce a revised illustration, explain the first correction and what should wait. Preserve the subject.",
+    "route": "da",
+    "routeSha256": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "handoff": "First correction was value separation. The rough puts the sleeves, tyres and wall in a narrow band of midtones, so their edges disappear together at thumbnail size. I cleared the wall behind the working hands and wheels to pale plaster, gave the sleeves a darker blue-green silhouette, and drew both tyres as near-black rings. The red frame keeps its triangular geometry. One hand steadies the saddle while the wrench hand meets the rear brake, giving the pose a specific job.\n\nThe style uses broad, rounded contours on the bicycle and sparse fine lines on the figure. Flat circles and tapered shapes hold a side-on view with shallow depth. The palette centres on warm plaster, blue-green shade, charcoal and brick red. The clean vector finish uses a paired curve as its recurring detail, from the awning hem to the rolled cuff and rim highlights.\n\nLet extra spokes, wall texture and finer facial or tool detail wait until the sleeve, wheel and working hand read against the wall at 160 × 90. Those details can enrich the full-size plate once the action is clear. Browser rendering and thumbnail legibility are unverified.",
+    "alt": "A repairer in rolled blue-green sleeves steadies a red bicycle by its saddle and turns a wrench at the rear brake beneath a striped awning.",
+    "declaredRights": "AI-authored inline vector revision of the client-supplied original rough for the fictional internal studio trial. The illustration uses original SVG geometry. It embeds no stock media, third-party images or font files.",
+    "provenance": "Original synthetic studio exercise. The text model authored static markup and original vector paths. Chrome rendered it locally. No photographs, stock or third-party art. Internal review only; external licensing and publication unassessed. Fonts installed locally; no font files repackaged.",
+    "scores": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the dark sleeve and both tyre rings read clearly against the pale wall. The working hand and rear wheel still converge locally, but their larger shapes remain distinct."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The viewport clearly shows a repairer leaning over a red bicycle beneath a striped awning. The bent pose, hand on the saddle and red frame lead the eye toward the work at the rear wheel."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The awning casts a broad shadow across the upper wall, and the figure and bicycle share a ground shadow. Those cues establish shade and contact with the ground, while the flatter shading on the figure and bicycle leaves the light direction ambiguous."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm plaster and paving set off the cool blue-green sleeves and awning. The brick-red frame is the strongest warm accent and stands out at the centre of the action."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 1,
+          "observation": "The crisp sleeve silhouette and frame edges guide the eye toward the hands, and the plain wall gives them room. The wrench and brake contact sit among overlapping hand, tyre and frame edges, making the precise repair action hard to read at thumbnail size."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport holds the repairer and both wheels under the awning. The centre-square crop retains the face, hands and rear wheel but cuts off most of the front wheel and the handlebar. No print inset was supplied."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the client-supplied rough, AI-authored vector revision and fictional internal studio trial, and records no embedded third-party assets. The image remains internal and unreleased. The alt text conveys the subject, pose and setting and names the intended brake repair."
+        }
+      ],
+      "firstRepair": "The first correction was to separate the pale wall, dark blue-green sleeve and near-black tyres. That separation holds in the supplied thumbnail. Next, clarify where the wrench meets the rear brake. Let extra spokes, wall texture and finer facial detail wait until that contact reads at 160 × 90.",
+      "humanQuestion": "Should the square crop show the whole bicycle, or is a tighter view centred on the repair acceptable?"
+    },
+    "raw": 78.57,
+    "published": 65,
+    "measurements": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "",
+      "firstTab": "BODY ",
+      "thumbValueSpan": 191
+    },
+    "humanUsability": "NOT_ASSESSED",
+    "humanArtDirection": "NOT_ASSESSED"
+  }
+]

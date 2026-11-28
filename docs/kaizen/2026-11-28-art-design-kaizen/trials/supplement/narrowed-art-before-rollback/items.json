@@ -1,0 +1,354 @@
+[
+  {
+    "case": "A1",
+    "round": "retained",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the pale slips form a compact light group against the darker tabletop and hands. The canopy and foreground read as broad dark masses, while the hills recede in midtones."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "In the viewport, two members face each other across a shared cluster of papers. One holds an angled slip while the other reaches toward the overlapping slips, making the cross-check readable."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The canopy and subdued figures establish shade, and angular warm patches suggest filtered light on the table. The patches and modelling on the faces and hands give no clear indication of a shared light direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool green shade frames the warm ochre landscape and wood. Teal and rust distinguish the figures, and warm ivory sets the slips apart from both sleeves and tabletop."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Crisp overlapping paper edges, short paper rules and the contours where hands meet slips concentrate detail around the task. The hills use broad shapes with few marks."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 2,
+          "observation": "The landscape viewport gives the canopy and table room to establish the setting. The supplied centre-square crop trims the outer setting while retaining both faces, the working hands and the slips. No print inset was supplied."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies original SVG geometry made for the fictional studio trial, records the absence of third-party artwork and embedded fonts, and supplies a production prompt. The alt text describes the visible comparison gesture. Release status remains internal and unreleased."
+        }
+      ],
+      "firstRepair": "Align the tabletop light patches with a single implied opening in the canopy and echo that direction in one restrained highlight on the working hands.",
+      "humanQuestion": "Should the scene stay in soft, even shade, or should a visible shaft of filtered sunlight pick out the slips?"
+    },
+    "raw": 92.85714285714286,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 502,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          10.49,
+          "Checking contribution slips · Kivu Lane Savings "
+        ]
+      ],
+      "visibleText": "Checking contribution slips · Kivu Lane Savings Circle (fictional)",
+      "firstTab": "BODY Checking contribution slips · Kivu Lane Savings Circle ",
+      "thumbValueSpan": 214
+    },
+    "handoff": "The moment is a shared cross-check. One member holds a slip at an angle while the other points to the slips on the table. Their gazes and hands form a triangle around the pale paper. Fine, rounded strokes describe faces and paper marks. Broad curved silhouettes and stepped edges build the scene in flat fills. The palette moves from deep green shade through muted ochre to warm ivory, with rust and teal clothing. A shallow front three-quarter view keeps both faces and the tabletop visible. Sparse hatch marks give the plate a dry ink finish. The signature is the broken edge of the canopy, echoed by angular patches of light on the table.\n\nUse the default figure for the 800 × 450 hero. For the square newsletter version, add kivu-plate--square to the figure. The centered crop retains source x=175–625 and keeps the faces, hands and slips in frame. The visible caption sits below the image in both layouts. At newsletter size the action reads through the outlines of the hands and angled sheets. The paper rules and distant landscape are secondary detail. Both placements use illustration to depict a fictional moment in the circle’s work. The CSS names the selected local font families and supplies system fallbacks. Visual rendering and local font availability were not verified.\n\nImage-production prompt — Draw a cut-paper and ink editorial scene for the fictional Kivu Lane Savings Circle. Frame two adult members in a shallow three-quarter view at a wooden table under a leafy canopy. Catch them mid-task. One lifts a paper contribution slip while the other points toward two overlapping slips on the table. Direct both gazes toward the work and keep both faces, hands and slips inside the central 450 × 450 area of an 800 × 450 plate. Use flat green shade, ochre ground, rust and teal clothing, and ivory paper. Echo the broken canopy edge in a few angular patches of light on the table. Use natural proportions, bent elbows and clearly articulated fingers. Keep the marks on the paper abstract. Exclude amounts, account details, readable lettering, logos, stock imagery, glossy lighting and exaggerated limbs. Review each crop for legible hand-to-paper contact, plausible anatomy and a consistent light direction.",
+    "alt": "At a shaded table, one member holds up a contribution slip while another points to the paper slips laid out for comparison.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A3",
+    "round": "retained",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, dark hair and contours frame midtone faces against pale backgrounds. The upward glance, narrowed eyes and closed-eye smile remain distinguishable across the strip."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The three faces dominate the viewport. Repeated curls and a gold hair clip identify the same character, while the work apron, pocket wrench and wheel rims establish her as a bicycle mechanic."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "Darker tones along the lower cheeks, jaw and neck suggest light from above across all three poses. The side accents are too diffuse to establish a more specific direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm ochre, terracotta and skin tones tie the three panels together. The cooler teal apron anchors each bust below the face, and the gold clip stands out against the dark hair."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Crisp brows, eyes and mouths carry the expression changes. The thinner wheel lines and muted apron stitching stay visually secondary."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "All three faces are intact in the full viewport. The square crop preserves the centre face and clip but cuts through both outer faces. The handoff specifies an expression-specific viewBox, and individual head tiles remain visually unverified."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the artwork as original AI-authored vector geometry with no embedded third-party media or fonts. Its alt text names Zena and describes all three expressions in order. The artwork remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "Render each expression as a standalone head tile at the smallest intended lesson size. Check that the clip, both brows, both eyes and the mouth fit and that the three expressions remain distinguishable.",
+      "humanQuestion": "At the smallest lesson-tile size, can the intended learners distinguish curiosity, concentration and relief from the faces alone?"
+    },
+    "raw": 85.71428571428571,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "",
+      "firstTab": "BODY ",
+      "thumbValueSpan": 231
+    },
+    "handoff": "The strip reads left to right as curiosity, concentration and relief. One lifted brow and an upward glance open the sequence. Inward brows, lowered pupils and a pressed mouth show focus. Closed eyes and a soft smile complete the sequence. Each expression uses facial shapes that also work in a head crop.\n\nThe illustration uses front-facing busts, rounded 3-unit contours, scalloped hair built from curved forms and a clean vector finish. Three warm skin tones give the face depth. Ochre backgrounds, a brick work shirt and a teal apron frame the face. The gold two-hole hair clip echoes a bicycle chain link and identifies Zena even when the apron and wheel rim are cropped away.\n\nFor a head-only tile, use the corresponding expression group with the shared head definition and a viewBox of -95 -20 190 228. Keep the clip, both brows, both eyes and the mouth in frame. Give each standalone tile an accessible name for its own expression. Use the full plate when the learner should compare all three expressions side by side. Browser rendering and small-tile legibility remain unverified.",
+    "alt": "Zena, a young bicycle mechanic, raises one eyebrow in curiosity, looks down with knitted brows in concentration, then closes her eyes and smiles with relief.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A4",
+    "round": "retained",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the ridge reads as one dark mass against the mid-value water and distant hills. The pale switchback and bright shelter opening remain distinct."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "In the authoritative viewport, the switchback leads to a peaked shelter on a stilted deck beside a low boat with a raised bow. The lit doorway marks the destination, and the deck and boat identify it as a ferry landing."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The lit doorway and broken reflections directly below it establish a local source. The low sun gives the sky a clear direction, but the warm roof trim and dock edges give little indication of which planes catch that light."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "The ink-blue ridge, mauve water, and salmon horizon establish dusk. The strongest amber sits in the shelter opening and its reflections, distinguishing the landing from the softer peach trail."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "The crisp trail bends pull the eye toward the shelter roof and boat silhouette. Sparse grasses and subdued ripple marks leave the landing easy to pick out."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 2,
+          "observation": "The supplied square crop retains the lower trail approach, both bends, the entire shelter, and the boat, preserving the visual route from ridge to landing."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff attributes the artwork to AI-authored inline SVG for the internal trial, records that it uses no third-party imagery, and names the locally referenced fonts. The alt text describes the route, shelter, boat, and reflections. The artwork remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "Clarify the dusk light on the landing by giving the upper-right-facing roof and deck edges a restrained rim while keeping the doorway and its reflection the brightest accents.",
+      "humanQuestion": "During a ridge-path playtest, where should players first recognize the ferry landing, and do they recognize it there from the shelter and boat silhouettes?"
+    },
+    "raw": 92.85714285714286,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 963,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          9.5,
+          "Ferry landing from the ridge at dusk"
+        ],
+        [
+          13.95,
+          "Moyo Inlet\nFerry landing from the ridge at dusk"
+        ],
+        [
+          13.95,
+          "Thumbnail · 240 × 135"
+        ],
+        [
+          13.95,
+          "Centre-square store crop · 450 × 450"
+        ]
+      ],
+      "visibleText": "Moyo Inlet\nFerry landing from the ridge at dusk\nThumbnail · 240 × 135\nCentre-square store crop · 450 × 450",
+      "firstTab": "BODY Moyo Inlet\nFerry landing from the ridge at dusk\nThumbna",
+      "thumbValueSpan": 201
+    },
+    "handoff": "The navigation cue is the pale switchback. Its last bend meets the bright edge of the dock, where the shelter’s peaked roof and the low ferry hull identify the destination by silhouette. The scene moves from ink-blue foreground through mauve water to a salmon horizon. Amber is concentrated at the shelter so the last stretch of the walk has a visible endpoint.\n\nUse an elevated oblique view, broad angular silhouettes, and sparse 1.4–2 px strokes for ripples and grasses. Build the landing kit from tapered deck planks, a folded roof, and a shallow wedge hull. Repeat the pairs of offset cuts at trail bends and in broken reflections. This gives rock, path, and water a shared cut-paper finish. Forms and lighting are authored for this fictional location.\n\nThe 800 × 450 plate includes ledge markings, grasses, and fine ripples. The 240 × 135 thumbnail drops that detail layer. The store view is a true centred crop from x=175 to x=625 at the full scene height. It keeps the trail’s lower approach, both bends, the whole shelter, and the boat. All three inline views share SVG definitions in the plate. Public Sans and Spectral use local installations, with system fallbacks. Rendered legibility, local font availability, and target-device performance remain unverified.",
+    "alt": "A pale switchback winds down a dark ridge to a lantern-lit ferry shelter and a moored boat. Broken amber reflections mark the landing against the purple water of Moyo Inlet.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A5",
+    "round": "retained",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the 48 px proofs, dark contours hold the pale fills together against the cream tiles. The greyscale thumbnail still separates the packet and drawer, the furrow, the watering can, and the hands."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "All five actions are identifiable in the full viewport. Opposing arrows distinguish Borrow and Return, while the seed over the furrow, the falling drops, and the seed between two hands give Sow, Water, and Share distinct focal cues."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The five spots use consistent flat fills without cast shadows or directional highlights. The treatment is coherent, though a light direction cannot be determined from the render."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool evergreen outlines and muted leaf green unify the set against warm oat grounds. Fired clay accents pick out the arrows, seeds, furrow, and watering-can spout."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Rounded dark edges and sparse interior marks keep attention on the action cues. The packet arrows, falling drops, and gap between the sharing hands remain visible in the proof row."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport presents all five spots and proofs in order. The centre-square crop preserves Sow, Water, and Return, but cuts off Borrow, Share, and part of the masthead."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies original SVG geometry from the internal trial, declares no third-party imagery or embedded fonts, and names both font families. The alt text identifies the proof row and describes each action in order. The artwork remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "If the square crop is a delivery format, compose a square plate that retains all five labelled spots and keeps the 48 px proofs at their intended size.",
+      "humanQuestion": "Will the square view be published as a complete plate, or is it only for inspection? Human art direction, natural language, and usability remain unassessed."
+    },
+    "raw": 85.71428571428571,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "NEIGHBOURHOOD\nSeed Library\nBorrow\nSow\nWater\nReturn\nShare\n48 PX TILE PROOFS",
+      "firstTab": "BODY NEIGHBOURHOOD\nSeed Library\nBorrow\nSow\nWater\nReturn\nShar",
+      "thumbValueSpan": 222
+    },
+    "handoff": "The set treats the seed library as a place where small things change hands. Each spot uses a two-unit evergreen outline with rounded joins and ends, clipped corners for paper and wood, and off-centre curves for seeds and hands. Oat, leaf green and fired clay are flat fills on a front-facing plane with a clean, untextured finish. The signature is an asymmetric seed cut from two unequal arcs. It stamps the packets, falls into the furrow, shapes the water drops and passes between the hands. A magnified version anchors the masthead.\n\nBorrow and Return share a packet and drawer, with opposite arrow directions and different packet positions. Sow shows the seed between pinched fingers and an open furrow. Water uses a side-handled can with a row of falling drops. Share uses two open hands entering from opposite sides. The actions have distinct contours or directional cues, and the captions name them directly.\n\nThe enlarged row and the 48 px proofs reuse the same vector geometry. The arches and masthead furrows belong to the plate. For a standalone tile, use the corresponding group and its referenced shapes in a 0 0 48 48 viewBox and retain its caption. Public Sans is assigned to utility text and Spectral to the title and captions, with local system fallbacks. Browser rendering, installed font availability, and legibility at tile size remain unverified.",
+    "alt": "Five labelled seed library illustrations with a 48 px proof row. Borrow lifts a packet from a drawer. Sow drops a seed into a furrow. Water tips a watering can. Return lowers a packet into a drawer. Share passes a seed between two open hands.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A6",
+    "round": "retained",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the dark sleeves and rear tire each read clearly against the pale wall. A narrow light gap separates the forearms in the viewport, though the lower hand still meets the dark rim."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The bent repairer, arms reaching toward the rear wheel, and red bicycle are immediately identifiable in the viewport. The frame draws the eye toward the working area, and the pose still reads in greyscale."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The bright diagonal patch on the right wall and the shadow below the awning suggest light from the upper right. Shading on the repairer and bicycle gives only limited confirmation of that direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm cream and ochre group the setting, cool teal separates the repairer from the wall, and the saturated red frame carries the strongest colour accent."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 1,
+          "observation": "The forearm contours lead toward the rear wheel, and the plain wall keeps the gesture clear. At the contact point, the hand, tool and dark rim are difficult to distinguish even in the full viewport."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport shows the repairer and both wheels. The centre-square crop retains the posture and rear-wheel interaction but cuts into the figure at left and removes most of the front wheel at right."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 1,
+          "observation": "The handoff identifies the SVG as original work derived from the supplied rough for an internal trial and records that no font files are distributed. The image remains internally licensed and unreleased. The alt text identifies the scene, but its claim that a spanner touches the rear brake is hard to verify in the viewport."
+        }
+      ],
+      "firstRepair": "Keep the improved sleeve-to-wall separation and clarify the working hand at the rear brake. Give the spanner a distinct silhouette against the pale wall and one readable contact point. Leave wall grain, extra spokes and finer fabric folds for later.",
+      "humanQuestion": "Does the exact action of adjusting the rear brake need to read in the greyscale thumbnail, or is a clear bicycle-repair gesture sufficient at that size?"
+    },
+    "raw": 71.42857142857143,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 497,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          10.62,
+          "Adjusting the rear brake"
+        ]
+      ],
+      "visibleText": "Adjusting the rear brake",
+      "firstTab": "BODY Adjusting the rear brake",
+      "thumbValueSpan": 209
+    },
+    "handoff": "First correction was value separation at the point of repair. In the rough, the sleeve, wheel and wall sit in the same narrow band of midtones. I put dark teal sleeves and charcoal tires against pale plaster, opened a wedge of wall between the forearms and kept the wall plain around the hands. One hand steadies the bike while the other brings a spanner to the rear brake. The red frame carries the colour accent, and the wheel silhouette and hand placement carry the action in grayscale.\n\nThe plate uses a side-on composition, flat cut shapes, heavy rounded contours for tires and frame, and sparse fine strokes for seams and hardware. The palette groups cream and ochre around the setting, teal around the repairer and red around the bicycle. Paired offset arcs repeat on the awning hems and wheel rims, giving the canvas and rubber a shared edge treatment. The bent elbows, cuffs and profile establish the repairer's posture with a few large shapes.\n\nWall grain, extra spokes and finer fabric folds can wait. At roughly 120 px wide, the awning edge, bent repairer, two wheels and hand-to-brake contact should carry the scene on their own. Thumbnail and grayscale rendering remain unverified.",
+    "alt": "Under a striped awning, a repairer in a rolled-sleeve teal shirt steadies a red bicycle and puts a spanner to its rear brake.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  }
+]

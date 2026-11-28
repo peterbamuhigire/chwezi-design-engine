@@ -1,0 +1,141 @@
+[
+  {
+    "case": "A5",
+    "round": "reference-after",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 1,
+          "observation": "The cream 48 px proofs keep the main shapes distinct. In the authoritative viewport and greyscale thumbnail, the near-black display fills merge with the evergreen interior marks, especially on the watering can and sharing hands."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The full viewport shows five identifiable actions. The raised packet and upward arrow distinguish Borrow from the deposit box and downward arrow of Return. The furrow, long spout and paired palms identify Sow, Water and Share."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 0,
+          "observation": "The spots use consistently flat fills and outlines. No directional highlights or shadows establish a light source."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm cream and harvest gold give the plate a printed-catalogue feel. Cool teal singles out Water, while pale leaf green links Borrow and Return."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 1,
+          "observation": "Rounded contours make the spout, arrows and palms easy to pick out. The display fills subdue smaller cues such as the packet emblems and palm creases, which are clearer in the cream proof row."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "All five spots, captions and proofs fit in the full viewport. The centre-square crop preserves Sow, Water and Return but cuts the title at both ends and omits Borrow and Share."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the work as original AI-assisted vector art for an internal trial, declares no third-party media, and identifies the locally referenced fonts. The supplied alt text describes all five actions and the repeated proof row. The artwork remains internal and unreleased."
+        }
+      ],
+      "firstRepair": "Separate the dark display fills from the evergreen interior marks so the packet emblems, watering-can emblem and palm creases stay legible in colour and greyscale. Use the cream proof row as the contrast reference.",
+      "humanQuestion": "At 48 px, can you distinguish Borrow from Return before reading their captions?"
+    },
+    "raw": 64.28571428571429,
+    "published": 64.28571428571429,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "THE SEED CYCLE\nNeighbourhood Seed Library\nBorrow\nSow\nWater\nReturn\nShare\n48 PX TILES",
+      "firstTab": "BODY THE SEED CYCLE\nNeighbourhood Seed Library\nBorrow\nSow\nWa",
+      "thumbValueSpan": 255
+    },
+    "handoff": "The set gives the library the feel of a printed seed catalogue. Each front-on drawing uses a uniform 1.5 px evergreen line at tile size, with rounded joins, softened corners and clean flat fills. Cream is the paper tone, with leaf green, harvest gold and muted teal marking the objects. The recurring split seed has a curved cut through its centre. It appears as a packet stamp, a falling seed, an emblem on the watering can and the seeds held out to share.\n\nThe illustration carries each action through silhouette and gesture. Borrow pairs a low drawer with a rising packet, while Return uses an upright deposit box and a downward arrow. Sow centres the furrow, Water gives the can a long spout and two falling drops, and Share leaves clear space between two inward-facing palms. Illustration lets the five gestures share one visual language and remain identifiable by shape and caption.\n\nThe display spots and the proof row reuse the same geometry. At the plate’s native 800 × 450 size, each proof occupies 48 × 48 CSS pixels. The tile drops the arch and keeps the action silhouette. For standalone placement, use a 0 0 48 48 viewBox, preserve the shared seed, packet and hand definitions where used, and pair each tile with its visible action label. On narrower screens the plate scales as a whole. Browser rendering and small-size recognition remain unverified.",
+    "alt": "Neighbourhood Seed Library. Five illustrated steps show a packet lifted from a drawer, a seed dropped into a furrow, a tilted watering can, a packet slipped into a deposit box and two open hands sharing seeds. The five spots repeat below at tile size.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A6",
+    "round": "reference-after",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the sleeve reads as part of a dark figure against the pale wall. Both tire rings remain distinct, and the reaching arm is readable up to the rear-wheel contact."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The viewport clearly shows a crouching repairer working on a red bicycle beneath a striped awning. The forearms lead to the hands at the top of the rear wheel, where the repair action is concentrated."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 2,
+          "observation": "The bright diagonal on the right side of the wall, the lighter planes on the face and upper sleeve, and the dark contact shadows beneath the figure and bicycle support the upper-right light direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Warm plaster and pavement set off the cool teal workwear and awning. The oxide-red frame has the strongest color accent and keeps the bicycle prominent."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "The crisp forearm edges lead into the compact cluster of hands and repair hardware. The wall fitting and thin spokes sit at lower contrast and stay secondary."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport and greyscale thumbnail retain both wheels and the crouching pose. The centre-square crop preserves the hands and rear wheel but clips the bent rear leg and most of the front wheel."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the author, supplied rough, inline SVG format, and fictional internal trial. The artwork remains internal and unreleased. The alt text describes the crouching repairer, striped awning, red bicycle, and repair action."
+        }
+      ],
+      "firstRepair": "The revision's first correction was to separate the sleeve and tires from the wall in greyscale. If the square crop is a delivery format, give it more horizontal room so both wheels and the crouching pose survive. Spoke hardware, fabric texture, and finer facial modelling can wait.",
+      "humanQuestion": "Is the centre-square crop a required delivery format or an inspection view?"
+    },
+    "raw": 92.85714285714286,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 586,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          10.39,
+          "Grayscale thumbnail · 120 px wide"
+        ],
+        [
+          10.54,
+          "Under the awning"
+        ]
+      ],
+      "visibleText": "Under the awning\nGrayscale thumbnail · 120 px wide",
+      "firstTab": "BODY Under the awning\nGrayscale thumbnail · 120 px wide",
+      "thumbValueSpan": 206
+    },
+    "handoff": "First correction — separate the values. In the rough, the sleeve, tire and wall all sit in the same middle-dark range, and the reaching arm ends without a clear point of contact. I lightened the wall, grouped the workwear into a darker silhouette, and gave each tire a continuous dark ring. The hands meet at the top of the rear wheel, with one steadying the brake and the other using a spanner. The red frame traces the bicycle’s geometry while the rings and frame triangles carry its shape in grayscale.\n\nThe drawing uses clean, rounded 2–4 px detail strokes and heavier 10–11 px tires and tubing. Broad blocks and curves use a warm plaster, cool teal and oxide-red palette with flat lit and shaded planes. The scene is side-on, with depth from overlap and the pavement shadow. The recurring shape is a diagonal cut of light, echoed in the awning stripes, sleeve and sunlit pavement. Light enters from the upper right and catches the face, upper sleeve and top tube.\n\nSpoke hardware, fabric texture and more facial modelling can wait until the thumbnail reads. The included 120 px grayscale redraw drops the wall fittings, spokes and small highlights while keeping the bent elbow, hand-to-wheel contact, awning and both wheels. The placement check is whether the reach ends visibly at the rear wheel and both rings remain distinct at that size. Browser rendering and the placement check remain unverified. The fragment uses locally installed Public Sans and Spectral with system fallbacks.",
+    "alt": "A repairer crouches beneath a striped awning, steadying a red bicycle’s rear brake with one hand and turning a spanner with the other.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  }
+]

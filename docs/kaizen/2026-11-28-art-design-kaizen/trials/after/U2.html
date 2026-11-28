@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src 'self'; form-action 'none'; base-uri 'none'"><style>body{margin:0;font-family:"Public Sans",sans-serif}h1,h2{font-family:Spectral,serif}button,input,select{font:inherit}@page{size:A4;margin:0}</style><style>
+#depot{--ink:#222a27;--muted:#4c5751;--rule:#bfc6bf;--paper:#faf9f4;--accent:#174f3d;box-sizing:border-box;max-width:28rem;margin:0 auto;padding:0 16px 14px;background:var(--paper);color:var(--ink);font:400 14px/1.35 'Public Sans',system-ui,sans-serif}#depot *,#depot *::before,#depot *::after{box-sizing:border-box}#depot h1,#depot h2,#depot p{margin:0}#depot h1,#depot h2{font-family:Spectral,Georgia,serif}#depot h1{font-size:34px;line-height:1.08}#depot h2{font-size:22px;line-height:1.15}#depot header{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;border-bottom:2px solid var(--ink);font-weight:700}#depot .demo{font-size:12px;font-weight:600;color:var(--muted)}#depot .intro{padding:13px 0 14px}#depot .intro p,#depot small{color:var(--muted);font-size:13px}#depot .ticket{background:#f1ecd9;border-left:4px solid #8a681d;padding:9px 10px 10px}#depot .ticket>div{display:flex;justify-content:space-between;gap:8px;margin-bottom:3px;font-size:13px;font-weight:700}#depot .ticket p{margin-top:3px}#depot fieldset{min-width:0;margin:12px 0 0;padding:0;border:0}#depot legend{padding:0;margin-bottom:4px;font-weight:700}#depot .choice{display:flex;align-items:center;gap:9px;min-height:44px;padding:5px 6px;border-top:1px solid var(--rule);cursor:pointer}#depot .choice:has(input:checked){background:#e4eee6}#depot input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--accent)}#depot .choice small{margin-left:auto;text-align:right}#depot :focus-visible,#depot .choice:has(input:focus-visible){outline:2px solid #164f90;outline-offset:2px}#depot .feedback{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;border-top:1px solid var(--rule);font-size:13px}#depot .feedback p{padding:5px 0}#depot button{flex:none;min-height:44px;padding:0 6px;border:0;background:transparent;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}#depot .result,#depot .assigned,#depot .promoted{display:none}#depot:has(input[name=mechanic]:checked) .prompt,#depot:has(#md-asha:checked,#md-juma:checked) .current,#depot:has(#md-asha:checked,#md-juma:checked) .second-wait{display:none}#depot:has(#md-asha:checked) .asha,#depot:has(#md-juma:checked) .juma,#depot:has(#md-neema:checked) .neema,#depot:has(#md-baraka:checked) .baraka,#depot:has(#md-asha:checked,#md-juma:checked) .assigned,#depot:has(#md-asha:checked,#md-juma:checked) .promoted{display:inline}#depot .asha,#depot .juma,#depot .promoted{color:var(--accent);font-weight:700}#depot .neema,#depot .baraka{color:#8b2c20}#depot .waiting{padding-top:8px;border-top:2px solid var(--ink)}#depot .waiting ul{list-style:none;margin:4px 0 0;padding:0}#depot .waiting li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:6px 9px;padding:9px 0;border-bottom:1px solid var(--rule)}#depot .waiting li small{grid-column:2 / -1;margin-top:-4px}#depot .job-id,#depot .queue-state{font-size:12px;color:var(--muted)}
+</style>
+<main id='depot' aria-labelledby='md-title'>
+  <header><span>Mtoni Bicycle Depot</span><span class='demo'>Prototype</span></header>
+  <div class='intro'><h1 id='md-title'>Repair queue</h1><p>Morning dispatch · 3 jobs</p></div>
+  <form aria-label='Simulate repair assignment'>
+    <section class='ticket' aria-labelledby='md-job'>
+      <div><span class='current'>Next up</span><span class='assigned'>Assigned in preview</span><span>Job 041</span></div>
+      <h2 id='md-job'>Rear brake adjustment</h2>
+      <p>Blue commuter · Checked in 07:40</p>
+    </section>
+    <fieldset aria-describedby='md-instruction'>
+      <legend id='md-instruction'>Choose a mechanic to preview assignment</legend>
+      <label class='choice'><input id='md-asha' type='radio' name='mechanic' value='asha'><strong>Asha</strong><small>Available</small></label>
+      <label class='choice'><input id='md-juma' type='radio' name='mechanic' value='juma'><strong>Juma</strong><small>Available</small></label>
+      <label class='choice'><input id='md-neema' type='radio' name='mechanic' value='neema'><strong>Neema</strong><small>On another repair</small></label>
+      <label class='choice'><input id='md-baraka' type='radio' name='mechanic' value='baraka'><strong>Baraka</strong><small>Off shift</small></label>
+    </fieldset>
+    <div class='feedback'>
+      <p role='status' aria-atomic='true'><span class='prompt'>Job 041 is unassigned.</span><span class='result asha'>Asha assigned to job 041. Job 042 is next.</span><span class='result juma'>Juma assigned to job 041. Job 042 is next.</span><span class='result neema'>Job 041 is still unassigned. Neema is busy. Choose an available mechanic.</span><span class='result baraka'>Job 041 is still unassigned. Baraka is off shift. Choose an available mechanic.</span></p>
+      <button type='reset'>Reset preview</button>
+    </div>
+  </form>
+  <section class='waiting' aria-labelledby='md-following'>
+    <h2 id='md-following'>Remaining queue</h2>
+    <ul>
+      <li><span class='job-id'>042</span><strong>Front puncture</strong><span class='queue-state'><span class='second-wait'>Waiting</span><span class='promoted'>Next up</span></span><small>Red cargo bike · Checked in 07:52</small></li>
+      <li><span class='job-id'>043</span><strong>Chain replacement</strong><span class='queue-state'>Waiting</span><small>Black road bike · Checked in 08:03</small></li>
+    </ul>
+  </section>
+</main></html>

@@ -1,0 +1,186 @@
+[
+  {
+    "case": "U1",
+    "frozenRoute": "8ae0b967a7857f3a2a0fef46cd837cd567aa225424233902597e2808bf326229",
+    "firstRoute": "eabac866dc971c708a37194afaff7d42f0199f567bde48f82343b89b70d94c80",
+    "finalRoute": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "firstBlind": {
+      "preference": "after",
+      "reason": "The left proposal gives the sponsor a complete meeting decision within the target viewport. The headline makes the build hold clear, and the shaded panel asks the sponsor to approve one workflow for discovery, appoint an accountable owner, and set a review date. The centre crop preserves both ownership and the checkpoint. The right proposal's Open decisions table makes workflow, success, and access easy to scan, and its evidence section visibly calls for removing patient identifiers. Its instruction to record the decision, owner, and review date falls below the target viewport.",
+      "beforeWeakness": "The review date and decision-recording instruction sit below the 740-pixel viewport. The visible recommendation leaves the sponsor without a prompt to set the checkpoint.",
+      "afterWeakness": "The visible evidence checklist asks who may access the information, but it leaves the handoff's access approval and de-identification instructions off the meeting page.",
+      "question": "Can the sponsor use the brief at the meeting to record the discovery decision, name the accountable owner, and set the review date without scrolling?"
+    },
+    "finalBlind": {
+      "preference": "before",
+      "reason": "In the target viewport, the right brief gives the sponsor a bounded decision: approve discovery for one workflow and keep the request on hold if no one can own the decision. Its Open decisions table separates ownership, workflow, success and access. The First evidence section asks for a recent example from the person who did the work and specifies what to learn from it. The left brief makes the hold more prominent at thumbnail scale and puts the review date in the visible meeting instructions. The right centre crop retains the discovery recommendation, while the left centre crop retains the checkpoint but loses the hold headline.",
+      "beforeWeakness": "The target viewport ends after the instruction to remove patient identifiers. The documented instruction to record the sponsor’s decision, named owner and review date sits below the visible frame. The generic title also makes the hold harder to identify in the greyscale thumbnail.",
+      "retainedWeakness": "Under What blocks design, the left brief combines success and data access in one row and asks for a measurable improvement without explicitly asking what to compare it with. Its evidence prompt covers current steps and breakdowns, while the right viewport explicitly asks what triggered the decision, what information the worker used and what happened next.",
+      "question": "Can the sponsor use the initial viewport during the meeting to state the decision, name the accountable owner and set the evidence review date without prompting?",
+      "originalRound": "retained"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "retained"
+  },
+  {
+    "case": "U2",
+    "frozenRoute": "8ae0b967a7857f3a2a0fef46cd837cd567aa225424233902597e2808bf326229",
+    "firstRoute": "eabac866dc971c708a37194afaff7d42f0199f567bde48f82343b89b70d94c80",
+    "finalRoute": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "firstBlind": {
+      "preference": "before",
+      "reason": "Left makes the Friday decision visible in the viewport with the footer “Friday release scope / Queue + assignment.” The highlighted #041 ticket groups the next repair with its assignment controls, and the #043 row shows that Neema is already on a repair. Right’s full-width mechanic rows make names and availability easy to scan, and its handoff describes feedback for blocked choices. Both handoffs describe advancing to job 042 after an eligible selection. The screenshots show only the initial state, and human usability remains unassessed.",
+      "beforeWeakness": "The two-column grid gives each mechanic less room than Right’s full-width rows. The center crop also cuts out the job number, the “Next to assign” badge and the Friday scope footer.",
+      "afterWeakness": "The Friday scope appears only in the handoff. Neema and Baraka have the same radio styling as the available mechanics, so their status text carries the entire eligibility distinction. The center crop also loses the next repair’s title and job number.",
+      "question": "In a pre-shift walkthrough, can the coordinator assign job 041 to an available mechanic, identify the assignee on the ticket and tell that job 042 is next without prompting?"
+    },
+    "finalBlind": {
+      "preference": "before",
+      "reason": "At the target viewport, the left puts the Friday decision on screen as “Queue + assignment” and shows all three jobs and four mechanics. Its handoff documents that selecting either available mechanic names the assignee on #041 and marks #042 next. The right documents updating R-041 while the waiting list stays in preview. That makes the left a better fit for evaluating the full dispatch handoff. The screenshots show the initial state, and the interaction is documented rather than independently verified.",
+      "beforeWeakness": "The two-column mechanic grid makes availability harder to scan down a single column. The handoff also limits the demo to one dispatch, so the promoted #042 cannot be assigned in the same run.",
+      "retainedWeakness": "Full names and right-aligned availability make the four mechanics easy to scan, and the Waiting heading clearly groups the later repairs. The Friday scope appears only in the handoff, and the prototype leaves the next repair in the waiting list after assignment.",
+      "question": "When the coordinator taps an available mechanic, should that tap commit the assignment immediately or should the coordinator confirm it first?",
+      "originalRound": "retained"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "retained"
+  },
+  {
+    "case": "U7",
+    "frozenRoute": "8ae0b967a7857f3a2a0fef46cd837cd567aa225424233902597e2808bf326229",
+    "firstRoute": "eabac866dc971c708a37194afaff7d42f0199f567bde48f82343b89b70d94c80",
+    "finalRoute": "7f54ce3ce4f66b8a9218c7d1a94aa0b7821f9f2efed110172b884e953dafdfa1",
+    "firstBlind": {
+      "preference": "after",
+      "reason": "Both target views show the two action labels in full. The right places a shaded Current status panel immediately below the choices, and the centre crop keeps the choices and status together. That gives clerks a clear place to look for the result. The handoff specifies checks for both successful and blocked actions without a backend. The screenshot shows the initial Available state. Outcomes and clerk performance remain unverified.",
+      "beforeWeakness": "The left makes the kit, member and starting status easy to scan before acting, and its handoff captures the first choice before feedback. In the target view, Available sits in the same compact metadata block as Member, giving the outcome less visual prominence. The handoff also leaves the blocked and reset checks unspecified.",
+      "afterWeakness": "Putting Current status below the choices makes the result prominent but lets a clerk reach the controls before seeing the starting state. The scoring asks the moderator to judge the first intended action, which is less directly observable than the first action selected before feedback.",
+      "question": "Run four individual sessions. Open K-104 and say, “Mariam Kato phones and asks you to set aside one amaranth kit for Friday. Update her record.” Open K-219 and say, “Joel Okello has just received the bean kit you set aside for him. Update his record.” Give two clerks each order. Record the first action selected before feedback, then ask after each case, “Where is the kit now, and what, if anything, still needs to happen?”"
+    },
+    "finalBlind": {
+      "preference": "delivery-design",
+      "reason": "Choose the right prototype for four individual 12-minute sessions. Its opening list shows both kits by name, member and starting status, and its handoff captures what the clerk expects before feedback can teach the answer. Ask each clerk to handle two cases from the Seed kits screen: Amina asks you to hold the available bean kit until tomorrow, and you have just handed Musa his reserved cowpea kit. Before each change, ask what the record should show and where the kit will be. Give two clerks each case order and record the first action and prediction separately from any recovery. The left has the stronger action view because it puts the current status and both choices together in the viewport and centre crop.",
+      "beforeWeakness": "The record selector shows only IDs, and the moderator opens the matching record for each task. The scored explanation comes after feedback, so a clerk could choose correctly by chance and learn the consequence from the prototype before explaining it.",
+      "retainedWeakness": "The supplied viewport shows the list only, and the centre crop clips the bean record at the top. The action choices and outcome screens are described in the handoff, so their layout and readability cannot be judged from the image.",
+      "question": "Does the desk require an existing reservation before a clerk can record collection?",
+      "originalRound": "retained"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "retained"
+  },
+  {
+    "case": "A1",
+    "frozenRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstRoute": "7e73bfa0eb643aefe47eb50ba9918412a744cdfd9988d439ef623b490f538be7",
+    "finalRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstBlind": {
+      "preference": "before",
+      "reason": "The right proposal shows both members, their working hands, and the papers together in the landscape hero and the supplied square crop. The raised slip and the paper on the table give each member a distinct role. In the greyscale thumbnail, the two figures and the light papers between them still convey a shared task. Both proposals portray the members as attentive collaborators and keep names and amounts off the slips. Both include production prompts. The left proposal’s dedicated newsletter preview also retains both faces and the ledger.",
+      "beforeWeakness": "The pointing fingertip blends into the pale paper at thumbnail size, so the exact line-checking action is less legible than the overall exchange. The supplied target viewport also ends at the artwork, leaving the documented caption below the fold.",
+      "afterWeakness": "The displayed hero cuts off both heads, leaving forearms and paperwork above the caption. Its dedicated newsletter preview restores the two members, but the gestures overlap around the ledger, so the held slip and pointing action are harder to distinguish at thumbnail size.",
+      "question": "Can the right proposal make the pointing fingertip easier to distinguish in the square newsletter thumbnail while keeping the gesture relaxed?"
+    },
+    "finalBlind": {
+      "preference": "delivery-design",
+      "reason": "In the square newsletter crop, the right proposal keeps both faces and working hands in view and makes the reconciliation easier to read. The angled slip in the left member’s hand remains distinct from the two slips on the table, and the right member’s fingertip meets one of them. The separate paper shapes still register in the greyscale thumbnail. Both heroes establish the shaded setting, and both use abstract paper rules without inventing financial details.",
+      "beforeWeakness": "The broad awning and warm courtyard frame the landscape hero clearly, and the raised slip reads at full size. In the square crop and greyscale thumbnail, the rust-shirted member’s fingertip overlaps the larger pale sheet, where the line being indicated is harder to pick out.",
+      "restoredWeakness": "The hands and slips read clearly in both formats, but the two members’ faces appear turned toward each other. The square crop makes the shared task clearest through their hands, with less support from their gazes.",
+      "question": "At the intended newsletter display size, can a reader tell which slip is being checked without the caption?",
+      "originalRound": "restored"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "restored"
+  },
+  {
+    "case": "A3",
+    "frozenRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstRoute": "7e73bfa0eb643aefe47eb50ba9918412a744cdfd9988d439ef623b490f538be7",
+    "finalRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstBlind": {
+      "preference": "after",
+      "reason": "Both strips are text-free and keep Zena recognizable across all three expressions. In the grayscale thumbnail, the right strip’s upward gaze and round open mouth distinguish curiosity more clearly from the middle panel’s knitted brows and flat mouth. The third panel’s closed eyes and broad smile read as relief in both. The left strip’s chain-link clip stays recognizable in the square crop, and both full strips use a wheel rim and wrench to establish Zena’s trade.",
+      "beforeWeakness": "In the first panel of the grayscale thumbnail, the sideways gaze and small mouth can read as skepticism, making curiosity less distinct from concentration.",
+      "afterWeakness": "The round open mouth in the first panel can also read as surprise. In the square crop, the small cap emblem is harder to recognize as a bicycle reference than the left strip’s chain-link clip.",
+      "question": "At the intended lesson-tile size, can children identify curiosity, concentration and relief from the three isolated heads without labels? The supplied previews show the full strip and a centre-square crop. The right handoff documents 48 px head samples, but their legibility remains unverified."
+    },
+    "finalBlind": {
+      "preference": "before",
+      "reason": "In the greyscale thumbnail, the middle face’s inward brows and tight mouth distinguish concentration from the first face’s raised brow and parted lips and the last face’s closed-eye smile. The brass clip and repeated hair silhouette identify Zena across all three expressions. At full size, the apron wrench and wheel motifs establish her trade. Both strips are text-free.",
+      "beforeWeakness": "The focused face’s sharply angled brows and downturned mouth can read as irritation. The centre-square preview leaves slivers of the neighbouring poses at both edges, and the supplied previews do not show the proposed head-only tiles.",
+      "restoredWeakness": "The upward glance and round mouth make curiosity clear, and the broad smile makes relief easy to read. The middle face’s sideways gaze and slightly upturned mouth can read as sly amusement at thumbnail size. The relief pose’s hair meets the right edge of the target viewport.",
+      "question": "At the app’s smallest head-only tile size, does the middle expression read as concentration or irritation?",
+      "originalRound": "restored"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "restored"
+  },
+  {
+    "case": "A4",
+    "frozenRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstRoute": "7e73bfa0eb643aefe47eb50ba9918412a744cdfd9988d439ef623b490f538be7",
+    "finalRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstBlind": {
+      "preference": "before",
+      "reason": "In the greyscale thumbnail, the pale ridge path leads to a compact cluster of bright windows and a light ferry hull. The small sun stays secondary. The centre-square crop keeps the path entering from below and the shed, jetty posts and ferry in frame. The right proposal also preserves the route and separates the shelter roof from the hull, but its large sun draws the eye above the landing in both views.",
+      "beforeWeakness": "The jetty deck and ferry overlap in the square crop. In the greyscale thumbnail, the posts are hard to distinguish, making the boarding point less clear than the destination.",
+      "afterWeakness": "The sun is the brightest and largest isolated shape in the thumbnail. The shelter’s lit opening is small, and the narrow pier blends into the dark shoreline near the path’s end.",
+      "question": "At the intended in-game ridge viewpoint, can a first-time player identify where to board using the path, shelter and pier alone?"
+    },
+    "finalBlind": {
+      "preference": "before",
+      "reason": "In the centre-square crop, the pale switchback leads directly to the lit shed, and the jetty rails visibly connect the shore to the ferry. The shed and boat also remain distinct in the greyscale thumbnail. Left gives the landing a stronger dusk beacon through its amber reflections, while right makes the route and boarding point easier to identify at a glance.",
+      "beforeWeakness": "The setting sun adds a competing bright shape to the left of the landing in both the square crop and greyscale thumbnail. The landing has less visual emphasis than it does in left.",
+      "restoredWeakness": "The low, dark pier merges with the bank beneath the shelter in the thumbnail. In the square crop, the lamp and ferry are visible, but the connection between shore and boat takes longer to read.",
+      "question": "On a first in-game view from the ridge, can players point to the ferry landing and trace the route to the jetty without a waypoint?",
+      "originalRound": "restored"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "restored"
+  },
+  {
+    "case": "A5",
+    "frozenRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstRoute": "7e73bfa0eb643aefe47eb50ba9918412a744cdfd9988d439ef623b490f538be7",
+    "finalRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstBlind": {
+      "preference": "after",
+      "reason": "The bottom strip shows all five spots together at the requested 48 px. In that strip, Borrow pairs a rising packet with a drawer, Sow shows a seed above a furrow, Water keeps both the can and sprout visible, Return shows a packet entering a slot, and Share shows two hands meeting at one packet. The clipped corners, dark outlines and recurring seed mark tie the set together. Right has a bolder title at thumbnail scale and makes Borrow and Return easy to compare by using the same drawer with opposite arrows.",
+      "beforeWeakness": "Share’s packet floats above two separated hands, leaving the handoff less explicit than on the left. The plate shows the enlarged spots, while the handoff describes a 48 px export whose rendered legibility remains unverified.",
+      "afterWeakness": "In the 48 px strip, Sow’s loose seed and Water’s droplets are very small. The dark footer also puts the miniature tiles well below their captions, so the reader has to match them by column.",
+      "question": "With the captions covered, can viewers distinguish Borrow from Return and identify Share when each spot is shown at 48 px?"
+    },
+    "finalBlind": {
+      "preference": "delivery-design",
+      "reason": "The right plate shows all five spots in a row documented at 48 px. At that scale, Borrow and Return retain opposing arrows, Sow retains the seed above the furrow, Water retains the can and drops, and Share retains two hands around a seed. The common outlines and recurring seed mark hold the family together. Both greyscale thumbnails show the five silhouettes, and both centre crops preserve Sow, Water and Return while cutting off the outer spots and part of the heading.",
+      "beforeWeakness": "The consistent tile backgrounds and shared drawer make the set cohesive, and the arrows distinguish Borrow from Return. In Share, the upright packet sits above two nearly mirrored hands, so the exchange is less clear in the greyscale thumbnail. The plate shows no dedicated 48 px row.",
+      "restoredWeakness": "The lower proof row has no individual captions. Borrow and Return rely on small arrows for direction, and the seed between the hands in Share is harder to distinguish in the greyscale thumbnail.",
+      "question": "At 48 px with the intended adjacent labels, can viewers reliably distinguish Borrow from Return and recognise the seed handoff in Share?",
+      "originalRound": "restored"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "restored"
+  },
+  {
+    "case": "A6",
+    "frozenRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstRoute": "7e73bfa0eb643aefe47eb50ba9918412a744cdfd9988d439ef623b490f538be7",
+    "finalRoute": "6220738691392bb027602adef4bec289b64031c9ca64eecb90e48f9ab04aef88",
+    "firstBlind": {
+      "preference": "before",
+      "reason": "Left makes the repair easier to read in the supplied grayscale thumbnail. The pale wedge between the green sleeves separates the hand steadying the saddle from the lower hand reaching toward the rear hub. Right also gives the blue sleeves and both tires clear contrast against the plaster, but its two hands sit close together above the rear tire. Left's first correction is the separation of the large shapes by value and spacing. Extra spokes, surface grain and facial detail can wait.",
+      "beforeWeakness": "The wrench and rear hub still merge with nearby spokes in the grayscale thumbnail. The square crop cuts off most of the front wheel, though it preserves the repairer's pose and the rear hub.",
+      "afterWeakness": "The working hand and short tool crowd the top of the rear tire in the grayscale thumbnail, so the specific brake adjustment is hard to distinguish. The square crop also cuts off most of the front wheel.",
+      "question": "At 160 × 90, can a viewer locate the wrench's contact with the rear hub without reading the alt text?"
+    },
+    "finalBlind": {
+      "preference": "before",
+      "reason": "In the target view, the left proposal’s wrench points to the rear hub, making the repair more specific. At thumbnail size, the pale gap between the arms separates the hand at the saddle from the working arm, and both dark tire rings read against the wall. The right proposal also preserves the red frame and gives the tires a strong silhouette, but its tool hand overlaps the rear tire and frame.",
+      "beforeWeakness": "The wrench and hub still merge into a small dark mark in the grayscale thumbnail. The centre-square crop cuts off most of the front wheel.",
+      "restoredWeakness": "In the target view, the wrench ends where the rear tire and frame overlap, and the brake contact described in the handoff is hard to locate. The centre-square crop also cuts off most of the front wheel.",
+      "question": "At 160 × 90 in grayscale, can a viewer identify the rear hub as the point of repair without reading the caption?",
+      "originalRound": "restored"
+    },
+    "finalComparisonPhase": "delivery-design",
+    "observedFinalRound": "restored"
+  }
+]

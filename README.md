@@ -404,6 +404,7 @@ The improvement records:
 - [`docs/README.md`](docs/README.md) indexes the older audits and plans.
 - [`docs/kaizen/2026-10-readme-kaizen/readme-kaizen-record.md`](docs/kaizen/2026-10-readme-kaizen/readme-kaizen-record.md) records the scoped kaizen that restructured this README. It published no score.
 - [`docs/kaizen/2026-11-product-excellence-standard/`](docs/kaizen/2026-11-product-excellence-standard/README.md) (8 November 2026) records the adoption of the standard and its independent audit. It published no score.
+- The [art and design Kaizen record](docs/kaizen/2026-11-28-art-design-kaizen/00-scope-and-evidence.md) and [reviewer packet](docs/kaizen/2026-11-28-art-design-kaizen/trials/review.html) cover the prototype and illustration trials, paired renders, validator results and open human judgments.
 
 The change list for both October cycles follows in [What the October 2026 kaizen improved](#what-the-october-2026-kaizen-improved) and [What the October 2026 kaizen added](#what-the-october-2026-kaizen-added).
 
@@ -431,7 +432,8 @@ These come from the [next-cycle record](docs/kaizen/2026-10-engine-kaizen-pass-2
   - The legal-sector references follow US-style bar rules and carry unsourced conversion statistics.
 - **The `tokens-from-pack.json` example fails the token validator** (see [Design token validator](#design-token-validator)).
 - **Three sources are `NOT_ASSESSED`:** ISO 14289-2, the EUR-Lex text of Directive (EU) 2019/882 and the Material guidance site. Model currentness did not pass.
-- **Owner decisions are pending:** the doctrine header (version 0.2.0), the promised `doctrine/examples/` folder (absent) and a local path in section 5 of the doctrine; public history that still holds paths removed from the working tree; and the local origin line in the font licence files.
+- **Owner decisions are pending:** the doctrine header (version 0.2.0), the promised `doctrine/examples/` folder (absent), public history that still holds paths removed from the working tree, and the local origin line in the font licence files.
+- **The art and design trial awaits human review.** Get a qualified UX and art-direction verdict against the paired renders, plus native-language and assistive-technology evidence where applicable. [Open trial findings](docs/kaizen/2026-11-28-art-design-kaizen/06-next-cycle.md).
 
 ### Date-triggered gates
 
@@ -441,6 +443,7 @@ No validator fails because of the calendar. The only date logic is a stale-recor
 |---|---|---|
 | 2026-12-20 | `validate_design_catalog.py` starts to list 13 catalogue records as stale (due 2026-12-19); 19 from 2026-12-29 (six more due 2026-12-28). Warnings only | Recheck the records, or set a new `recheck_due` with evidence |
 | 2026-12-07 | First review-by date in the standard's currentness register (library versions); platform rows follow on 2027-02-07 and standards rows on 2027-05-07. No validator reads these dates | Re-read each source; a lapsed row becomes `NOT_ASSESSED` and the stricter Chwezi value holds |
+| 2026-12-13 | Art and design Kaizen re-audit | Re-measure on signed human feedback or a changed device, placement, font or rights decision, model release or runtime catalogue. [Review owners and checks](docs/kaizen/2026-11-28-art-design-kaizen/06-next-cycle.md). |
 | 2026-12-29 | Targeted re-check of the font watchlist (seven faces) and any source-register row that moved. No validator reads this date | Re-research the watchlist under `doctrine/references/living-slop-refresh-protocol.md` |
 | 2027-01-27 | Review date of every row in `governance/standards-source-register.md` (DGN-001 to DGN-011 and DGN-013) and of the full re-audit. No validator reads this date | Re-read each primary source and record the access date; sources that cannot be read stay `NOT_ASSESSED` |
 
