@@ -102,6 +102,10 @@ viewer could recognise as *yours* with the logo cropped off.
    Define the **density ladder**: what drops out as the illustration shrinks (a spot icon-scale
    illustration drops texture and background; the hero keeps them). See
    `references/illustration-system.md` §Spot vs scene.
+   Use the [placement proof and critique sequence](references/illustration-system.md#placement-proofs-and-critique)
+   for original illustrations. Show the actual smallest derivative for each distinct action or
+   expression in addition to the main plate. When the design uses directional light, confirm
+   that the finished proof has visible cues on separate forms.
 4. **Write character / object construction rules.** So any illustrator extends the set on-model:
    proportion system (head-to-body ratio, hand/foot treatment), **anatomy and joint logic** (how
    limbs bend, whether figures have faces and what the face language is), **diversity handled with

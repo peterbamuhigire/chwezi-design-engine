@@ -41,6 +41,7 @@ Turn the player fantasy into an authored, scalable visual system whose world, ch
 1. State three to five visual pillars as observable choices linked to player fantasy, verbs, emotions and exclusions; reject mood-board adjectives without operational meaning.
 2. Establish gameplay readability: silhouettes, faction/role cues, affordances, threat hierarchy, navigation landmarks, value grouping and camera-distance checks.
 3. Define shape, line, proportion, perspective, colour-role, lighting/material, texture/finish, animation and VFX hierarchy across characters, world, props and UI-world seams.
+   For painted concepts, use the [placement proof and critique sequence](../../11-imagery-illustration-and-art-direction/illustration-style-and-systems/references/illustration-system.md#placement-proofs-and-critique). At the gameplay and store views, check that the landmark reads by value and that separate structures show consistent light direction.
 4. Create a colour script for emotional and gameplay progression while delegating palette construction and contrast verification to existing colour skills.
 5. Separate historical/cultural fact, fiction and inspiration; record motif meaning, source, permitted use, named reviewer/rights owner, disagreement and unapproved treatments. Research alone is not permission.
 6. Prove a representative asset ladder at near/far, calm/intense, 2D/3D and target-device budgets. Define LOD/simplification, reuse, variants, naming, source files and export/handoff.
