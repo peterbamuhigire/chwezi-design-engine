@@ -1,0 +1,73 @@
+[
+  {
+    "check": "Design delivery manifest",
+    "exit": 0,
+    "verdict": "CONDITIONAL"
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U1",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "decorative-side-stripe",
+        "severity": "warning",
+        "message": "border-left: .25rem solid #18453b side stripe on .kiwani-brief .decision"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U2",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "decorative-side-stripe",
+        "severity": "warning",
+        "message": "border-left: 4px solid #8a681d side stripe on #depot .ticket"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U7",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "decorative-side-stripe",
+        "severity": "warning",
+        "message": "border-left: 4px solid #2b5037 side stripe on .ks .status"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A1",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A3",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A4",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A5",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A6",
+    "exit": 0,
+    "findings": []
+  }
+]

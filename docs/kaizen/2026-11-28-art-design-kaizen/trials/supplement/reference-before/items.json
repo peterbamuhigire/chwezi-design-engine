@@ -1,0 +1,137 @@
+[
+  {
+    "case": "A5",
+    "round": "reference-before",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 1,
+          "observation": "Dark contours keep the tray, watering can and return box distinct in the greyscale thumbnail. The seed and hands in Share compress into a tight cluster, so the exchange is less clear at that scale. Standalone 48 px legibility remains unverified."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "Each spot has a readable subject in the supplied viewport. Borrow sends a packet up and out of an open tray, Return directs a packet down into a slot, and the seed sits between two hands in Share."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "Flat fills and overlap give the five spots a consistent treatment. There are no visible highlights or cast shadows to establish a light direction."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "The oat ground, warm ochre and clay tiles, muted sage, and deep evergreen contours give the set a coherent seed-packet palette."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 2,
+          "observation": "Rounded contours unify the five spots. Detail is concentrated on the actions, including the furrow beneath the seed, the drops beneath the watering-can spout and the arrows beside the packets."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The authoritative viewport shows all five evenly spaced spots with complete labels. The centre-square crop preserves Sow, Water and Return, while Borrow and Share fall outside it and the title is cut on the left. No print inset is supplied."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff identifies the paths as original AI-authored SVG for the trial and records the font families and absence of stock or third-party artwork. The alt text describes all five actions in order. The artwork remains internally licensed and unreleased."
+        }
+      ],
+      "firstRepair": "Render all five spots at 48 × 48 in colour and greyscale. Check Share first and, if the shapes merge, open the gap between the seed and the hands so the exchange reads at tile size.",
+      "humanQuestion": "Should a square placement show all five actions, or is a three-spot excerpt acceptable?"
+    },
+    "raw": 78.57142857142857,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 450,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [],
+      "visibleText": "THE SEED CYCLE\nNeighbourhood Seed Library\nBorrow\nSow\nWater\nReturn\nShare",
+      "firstTab": "BODY THE SEED CYCLE\nNeighbourhood Seed Library\nBorrow\nSow\nWa",
+      "thumbValueSpan": 223
+    },
+    "handoff": "The set borrows its warmth from printed seed packets. Each spot uses a uniform 2 px evergreen contour on a 48 px grid, with rounded caps and joins, flat front-on forms, and overlap for depth. Rounded boxes, cut-corner packets, and curved seeds make up the shape library. Oat paper and evergreen are the base, with sage, ochre, and clay as flat accents. The finish is clean vector. The signature is a seed with one pinched tip and a diagonal crease. It appears on both packets, in the furrow and handoff scenes, and as a small stamp on the watering can. Borrow moves up and out of an open tray. Return moves down into a slot. Their directions and silhouettes distinguish them in grayscale. The plate enlarges the same five drawings and adds the botanical header. For a 48 px tile, use the corresponding nested SVG at 48 × 48, remove its plate x and y coordinates, and keep the action label alongside it. Illustration makes each step legible through one small scene. The artwork is sized for 48 px. Rendered legibility and local font availability remain unverified.",
+    "alt": "Five seed library spots show a packet lifted from a tray, a seed dropped into a furrow, a watering can sprinkling, a packet slipped into a return box, and a seed passed between two hands.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  },
+  {
+    "case": "A6",
+    "round": "reference-before",
+    "observed": {
+      "lines": [
+        {
+          "axis": "value grouping at small size",
+          "score": 2,
+          "observation": "In the greyscale thumbnail, the dark working silhouette and both tire rings stand out against the pale wall. The cuff and rear tire still converge locally where the repairer reaches into the bike."
+        },
+        {
+          "axis": "focal point and readable subject",
+          "score": 2,
+          "observation": "The viewport clearly shows a repairer leaning into the rear wheel of a red bicycle beneath a striped awning. The bent elbow, exposed hand and angled wrench identify the work at the rear wheel."
+        },
+        {
+          "axis": "coherent light direction",
+          "score": 1,
+          "observation": "The shaded band beneath the awning and the diagonal daylight on the wall establish shelter and open light. The broad ground shadow and limited modelling on the repairer leave the precise light direction uncertain."
+        },
+        {
+          "axis": "palette and temperature intention",
+          "score": 2,
+          "observation": "Cool teal workwear separates the repairer from the warm plaster and canvas, while the vermilion frame gives the bicycle a distinct colour accent."
+        },
+        {
+          "axis": "edges and detail direct attention",
+          "score": 1,
+          "observation": "Muted spokes and broad clothing shapes keep the main silhouettes readable, but the cuff, wrench and rear rim crowd together at the repair point, especially in greyscale."
+        },
+        {
+          "axis": "placement and crop survival",
+          "score": 1,
+          "observation": "The full viewport contains the repairer, awning and both complete wheels. The centre-square crop retains the repair action and awning but cuts off the handlebar and much of the front wheel, missing the handoff's two-wheel crop goal."
+        },
+        {
+          "axis": "traceable provenance and useful alt text",
+          "score": 2,
+          "observation": "The handoff traces the AI-assisted SVG to the client-supplied rough, identifies the local font references and records that external publication rights were unassessed. The alt text names the repairer, wrench, red bicycle and striped awning. The image remains internal and unreleased."
+        }
+      ],
+      "firstRepair": "Keep the dark sleeve and tire against the pale wall. Refine the overlap at the cuff, hand and wrench so the repair gesture reads at 160 × 90 in greyscale. Defer extra spokes, facial modelling, stitching and wall texture until that contact point reads.",
+      "humanQuestion": "For a square adaptation, should the composition pull back to keep both wheels complete, or stay tight on the repair gesture?"
+    },
+    "raw": 78.57142857142857,
+    "published": 65,
+    "metrics": {
+      "viewport": [
+        800,
+        450
+      ],
+      "documentWidth": 800,
+      "documentHeight": 495,
+      "headings": [],
+      "controls": [],
+      "clippedText": [],
+      "lowestSolidColourContrasts": [
+        [
+          11.88,
+          "Under the awning"
+        ]
+      ],
+      "visibleText": "Under the awning",
+      "firstTab": "BODY Under the awning",
+      "thumbValueSpan": 210
+    },
+    "handoff": "The first correction was to separate the large shapes by value. In the rough, the sleeve, wheel and wall sit in a narrow band of midtones, so the reaching arm loses its edge and the wheel becomes part of the background. The revision puts a dark teal sleeve and near-black tire against a pale plaster wall, with the cuff crossing the rear rim only at the repair point. Two distinct wheel circles and a red frame triangle carry the bike’s shape. The bent elbow, exposed hand and wrench make the repair action specific.\n\nThe plate uses a straight side view, with depth from overlap and a broad wedge of daylight. Circles and angled flat shapes build the bicycle and awning, while the repairer uses curved silhouettes with clear elbow and knee bends. Rounded 2–4 px detail strokes sit inside broad flat fills and occasional shadow shapes. The palette is plaster and canvas neutrals, a three-tone workwear green, charcoal rubber and a vermilion frame. The recurring mark is a pair of offset edge lines that follows the awning hem, then reappears on the cuff and sleeve. The finish is clean vector.\n\nLet extra spokes, facial modelling, stitching and wall texture wait until the sleeve, wheel and wrench hand read together at 160×90 in grayscale. A smaller crop or adaptation should retain the awning edge, working silhouette and two wheel circles before adding back detail. Browser rendering and thumbnail legibility are unverified. The caption uses locally installed Spectral with a serif fallback. Public Sans is the local utility family.",
+    "alt": "A repairer in a teal work shirt leans over the rear wheel of a red bicycle, wrench in hand, beneath a striped awning.",
+    "provenance": "Original local synthetic case. Model-authored vector/markup rendered by Chrome; no stock or book image."
+  }
+]

@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src 'self'; form-action 'none'; base-uri 'none'"><style>body{margin:0;font-family:"Public Sans",sans-serif}h1,h2{font-family:Spectral,serif}button,input,select{font:inherit}@page{size:A4;margin:0}</style><style>
+.ks,.ks *{box-sizing:border-box}.ks{max-width:30rem;margin:auto;padding:1rem 1rem 1.25rem;background:#fbf8ee;color:#202b23;font:1rem/1.45 'Public Sans',Arial,sans-serif}.ks h1,.ks h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0;overflow-wrap:anywhere}.ks h1{font-size:2rem}.ks h2{font-size:1.6rem}.ks p{margin:0}.ks header{border-top:5px solid #2b5037;border-bottom:1px solid #9ea78f;padding:.65rem 0 .85rem}.ks .library{font-weight:700;font-size:.85rem;margin-bottom:.25rem}.ks fieldset{border:0;margin:0;padding:0;min-inline-size:0}.ks legend{font-weight:700;padding:0;margin-bottom:.35rem}.ks .switch{margin:1rem 0 .8rem}.ks .records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.ks label{display:flex;align-items:center;gap:.55rem;min-height:46px;padding:.5rem .65rem;background:#fffdf7;border:1px solid #707967;cursor:pointer}.ks label:has(input:checked){background:#e7eee0;border-color:#2b5037;box-shadow:inset 3px 0 #2b5037}.ks input{margin:0;flex:none;width:1.15rem;height:1.15rem;accent-color:#2b5037}.ks :focus-visible{outline:3px solid #285da5;outline-offset:3px}.ks label:has(input:focus-visible){outline:3px solid #285da5;outline-offset:2px}.ks .record{display:none;margin:0;border:1px solid #9ea78f;background:#fffdf7;padding:.85rem}.ks:has(#ks-k104:checked) #ks-a,.ks:has(#ks-k219:checked) #ks-b{display:block}.ks .record-head{border-bottom:1px solid #c2c8b8;padding-bottom:.7rem;margin-bottom:.75rem}.ks .kit{margin-top:.25rem;color:#445142}.ks .actions{display:grid;gap:.4rem}.ks .status{margin-top:.75rem;padding:.6rem .7rem;border-left:4px solid #2b5037;background:#edf1e7}.ks .status h3{font-size:.85rem;margin:0 0 .1rem}.ks .status strong{font-size:1.05rem}.ks .status p + p{margin-top:.3rem}.ks .after{display:none}.ks form:has(.actions input:checked) .before{display:none}.ks form:has(.reserve:checked) .reserved-result,.ks form:has(.collect:checked) .collected-result{display:block}.ks form:has(.blocked:checked) .status{background:#f7eadc;border-color:#8a4726}.ks button{font:inherit;min-height:44px;margin-top:.35rem;padding:.35rem .15rem;border:0;background:transparent;color:#254a31;text-decoration:underline;cursor:pointer}
+</style>
+<main class='ks' aria-labelledby='ks-title'>
+  <header><p class='library'>Kisimba Seed Library</p><h1 id='ks-title'>Seed kit desk</h1></header>
+  <fieldset class='switch'><legend>Desk record</legend><div class='records'>
+    <label><input id='ks-k104' type='radio' name='ks-record' autocomplete='off' checked> K-104</label>
+    <label><input id='ks-k219' type='radio' name='ks-record' autocomplete='off'> K-219</label>
+  </div></fieldset>
+  <form id='ks-a' class='record' aria-labelledby='ks-name-a'>
+    <div class='record-head'><h2 id='ks-name-a'>Mariam Kato</h2><p class='kit'>Amaranth kit · 1 kit</p></div>
+    <fieldset class='actions'><legend>Kit action</legend>
+      <label><input class='reserve' type='radio' name='ks-action-a' autocomplete='off'> Reserve kit</label>
+      <label><input class='collect blocked' type='radio' name='ks-action-a' autocomplete='off'> Record collection</label>
+    </fieldset>
+    <section class='status' aria-labelledby='ks-status-a'><h3 id='ks-status-a'>Current status</h3>
+      <div class='before'><p><strong>Available</strong></p></div>
+      <div class='after reserved-result'><p><strong>Reserved</strong></p><p>One kit is held for Mariam Kato. Collection is pending.</p></div>
+      <div class='after collected-result'><p><strong>Available</strong></p><p>Collection could not be recorded. This kit needs a reservation first.</p></div>
+    </section>
+    <button type='reset'>Reset practice record</button>
+  </form>
+  <form id='ks-b' class='record' aria-labelledby='ks-name-b'>
+    <div class='record-head'><h2 id='ks-name-b'>Joel Okello</h2><p class='kit'>Bean kit · 1 kit</p></div>
+    <fieldset class='actions'><legend>Kit action</legend>
+      <label><input class='reserve blocked' type='radio' name='ks-action-b' autocomplete='off'> Reserve kit</label>
+      <label><input class='collect' type='radio' name='ks-action-b' autocomplete='off'> Record collection</label>
+    </fieldset>
+    <section class='status' aria-labelledby='ks-status-b'><h3 id='ks-status-b'>Current status</h3>
+      <div class='before'><p><strong>Reserved</strong></p></div>
+      <div class='after reserved-result'><p><strong>Reserved</strong></p><p>Joel Okello already has a kit held. The existing reservation is still open.</p></div>
+      <div class='after collected-result'><p><strong>Collected</strong></p><p>Collection is recorded for Joel Okello. His reservation is closed.</p></div>
+    </section>
+    <button type='reset'>Reset practice record</button>
+  </form>
+</main></html>

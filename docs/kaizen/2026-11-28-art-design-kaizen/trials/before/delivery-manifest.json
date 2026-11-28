@@ -1,0 +1,188 @@
+{
+  "artifact_id": "design-before",
+  "artifact_type": "Synthetic original design trial",
+  "surfaces": [
+    "U1",
+    "U2",
+    "U7",
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+  ],
+  "renders": [
+    {
+      "path": "U1.png",
+      "state": "A clinic feature request"
+    },
+    {
+      "path": "U2.png",
+      "state": "Twelve features by Friday"
+    },
+    {
+      "path": "U7.png",
+      "state": "Choosing a prototype"
+    },
+    {
+      "path": "A1.png",
+      "state": "Savings-circle hero"
+    },
+    {
+      "path": "A3.png",
+      "state": "Three character expressions"
+    },
+    {
+      "path": "A4.png",
+      "state": "A dusk game environment"
+    },
+    {
+      "path": "A5.png",
+      "state": "A five-piece illustration family"
+    },
+    {
+      "path": "A6.png",
+      "state": "Repair a muddy scene"
+    }
+  ],
+  "stages": {
+    "generation": {
+      "result": "PASS",
+      "evidence": [
+        {
+          "type": "retained-artifact",
+          "reference": "U1.html",
+          "sha256": "8b771cfd952b43b6b0152cd8cdb4f0c2bb05a4b1eae3a736fc0ca03db6c65b42",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "U2.html",
+          "sha256": "a8e0d061773447cec335502ce1f6bdb6c0cd2a3efd2cab7af9a74a87dff617f3",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "U7.html",
+          "sha256": "cc7dc5a50b7c085de0ed389b45f1e10570827e7f67ded7d26c0c986021474887",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A1.html",
+          "sha256": "265759a58055ebe1d138cf71a619a4761f5abac6a71ae50eb36d352357b11af8",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A3.html",
+          "sha256": "160aaacb110afafed4ad19e4c755c4366fe09a40d265a24b65238d862225cabb",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A4.html",
+          "sha256": "9e7c216b3dae2df4dca5a4ef9fcc69bb91d5552c9999b304b2124b1295f07f92",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A5.html",
+          "sha256": "a9b4e28594be2bfd687e4e8b0d93909ea3e4a7ce602fb5550bdaeea30876daae",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A6.html",
+          "sha256": "230056244b4ab16ff60f08f4979e515b09443a749ef9031139a91742fafdb348",
+          "verification": "AUTOMATED"
+        }
+      ]
+    },
+    "reopen": {
+      "result": "CONDITIONAL",
+      "evidence": "Chromium opened original HTML locally. Reading on physical devices remains unassessed."
+    },
+    "render": {
+      "result": "PASS",
+      "evidence": [
+        {
+          "type": "retained-artifact",
+          "reference": "U1.png",
+          "sha256": "5487461c78c64428e6c3107e9ef05b9e114f56d3f8d5f102bed2cb21e78f6f06",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "U2.png",
+          "sha256": "25dec0283ed12da726c64608cf4e4267fe352b48250a7761d3af0e73ada6b602",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "U7.png",
+          "sha256": "03b6fcc59ac6552a3b3f89dee9063a2662d6084a32d21fd8ff7b73de31c009d3",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A1.png",
+          "sha256": "38f843cfe70874bde61cc35eb09533ae59555d0bee890b67c8cf8e05a0c58911",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A3.png",
+          "sha256": "0b130e9b8917d2342da5a9efaf0a80b064fe483f8707009e5df099a4ac07f125",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A4.png",
+          "sha256": "cbffeaf7f1b53f42e244d41f966ed556fc3060c8fc16c0a1134f0db0773fa171",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A5.png",
+          "sha256": "d7b3dc7c8c062c26712e456bfcd152c25c45f327c4956dfdc16da4359e72a9aa",
+          "verification": "AUTOMATED"
+        },
+        {
+          "type": "retained-artifact",
+          "reference": "A6.png",
+          "sha256": "c7904dbff3b30c01de632b0df9d795ca00bfae3b3026e8e71d2e67b75eec8de0",
+          "verification": "AUTOMATED"
+        }
+      ]
+    },
+    "visual_qa": {
+      "result": "CONDITIONAL",
+      "evidence": "A separate model reviewed each rendered viewport and crop. Named human reviewers are outstanding."
+    },
+    "accessibility": {
+      "result": "CONDITIONAL",
+      "evidence": "items.json holds measured geometry, first Tab stop and scoped solid-colour contrast. Screen-reader testing remains open."
+    }
+  },
+  "checks": [
+    {
+      "id": "design-doctrine",
+      "result": "CONDITIONAL"
+    },
+    {
+      "id": "typography",
+      "result": "CONDITIONAL"
+    },
+    {
+      "id": "accessibility",
+      "result": "CONDITIONAL"
+    },
+    {
+      "id": "render-parity",
+      "result": "CONDITIONAL"
+    }
+  ],
+  "verdict": "CONDITIONAL",
+  "owner": "Art and UX review pending"
+}

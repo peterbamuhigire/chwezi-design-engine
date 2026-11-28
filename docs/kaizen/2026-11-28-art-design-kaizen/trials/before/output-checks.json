@@ -1,0 +1,73 @@
+[
+  {
+    "check": "Design delivery manifest",
+    "exit": 0,
+    "verdict": "CONDITIONAL"
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U1",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "decorative-side-stripe",
+        "severity": "warning",
+        "message": "border-left: 3px solid #205449 side stripe on .kiwani .recommendation"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U2",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "tiny-text",
+        "severity": "warning",
+        "message": "font-size 11px (11.0px) is below 12px"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "U7",
+    "exit": 0,
+    "findings": [
+      {
+        "rule": "decorative-side-stripe",
+        "severity": "warning",
+        "message": "border-inline-start: 3px solid #354b3c side stripe on .ksl .feedback"
+      }
+    ]
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A1",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A3",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A4",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A5",
+    "exit": 0,
+    "findings": []
+  },
+  {
+    "check": "Static slop scan",
+    "case": "A6",
+    "exit": 0,
+    "findings": []
+  }
+]
