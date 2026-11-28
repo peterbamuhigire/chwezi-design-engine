@@ -404,7 +404,7 @@ The improvement records:
 - [`docs/README.md`](docs/README.md) indexes the older audits and plans.
 - [`docs/kaizen/2026-10-readme-kaizen/readme-kaizen-record.md`](docs/kaizen/2026-10-readme-kaizen/readme-kaizen-record.md) records the scoped kaizen that restructured this README. It published no score.
 - [`docs/kaizen/2026-11-product-excellence-standard/`](docs/kaizen/2026-11-product-excellence-standard/README.md) (8 November 2026) records the adoption of the standard and its independent audit. It published no score.
-- The [art and design Kaizen](docs/kaizen/2026-11-28-art-design-kaizen/00-scope-and-evidence.md) records the prototype and illustration trials, original renders, validator results and open human judgments.
+- The [art and design Kaizen record](docs/kaizen/2026-11-28-art-design-kaizen/00-scope-and-evidence.md) and [reviewer packet](docs/kaizen/2026-11-28-art-design-kaizen/trials/review.html) cover the prototype and illustration trials, paired renders, validator results and open human judgments.
 
 The change list for both October cycles follows in [What the October 2026 kaizen improved](#what-the-october-2026-kaizen-improved) and [What the October 2026 kaizen added](#what-the-october-2026-kaizen-added).
 
