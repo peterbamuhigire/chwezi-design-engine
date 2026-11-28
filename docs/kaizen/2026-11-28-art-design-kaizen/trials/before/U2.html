@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src 'self'; form-action 'none'; base-uri 'none'"><style>body{margin:0;font-family:"Public Sans",sans-serif}h1,h2{font-family:Spectral,serif}button,input,select{font:inherit}@page{size:A4;margin:0}</style><style>
+.mtoni{box-sizing:border-box;max-width:480px;min-height:100svh;margin:auto;padding:18px 16px 16px;background:#f7f3e9;color:#202b24;font:15px/1.35 'Public Sans',system-ui,sans-serif} .mtoni *{box-sizing:border-box}.mtoni h1,.mtoni h2,.mtoni h3,.mtoni p{margin:0}.mtoni h1,.mtoni h2,.mtoni h3{font-family:Spectral,Georgia,serif}.mast,.queue-head,.ticket-line,.demo-result,.scope{display:flex;align-items:center;justify-content:space-between;gap:10px}.mast{padding-bottom:12px;border-bottom:1px solid #56675a;font-size:13px}.mast small{color:#4d5b50;font-size:12px}.mtoni h1{margin-top:13px;font-size:38px;line-height:1.06;letter-spacing:-.035em}.queue-head{margin:10px 0 14px;color:#4d5b50;font-size:13px}.queue-head p{font-family:Spectral,Georgia,serif;font-size:15px}.mtoni ol{margin:0;padding:0;list-style:none}.lead-ticket{background:#fffdf7;border:1px solid #8a9788;border-top:4px solid #235640}.lead-header{padding:11px 12px 10px}.ticket-line{font-size:12px;color:#4d5b50}.flag{display:inline-block;padding:3px 7px;background:#ead8ad;color:#4e3610;font-weight:700}.mtoni h2{margin-top:6px;font-size:25px;line-height:1.1}.bike{margin-top:3px!important;color:#4d5b50;font-size:13px}.mtoni form{margin:0;padding:8px 12px 5px;border-top:1px dashed #a5ad9c;background:#f1f4eb}.mtoni fieldset{min-inline-size:0;margin:0;padding:0;border:0}.mtoni legend{margin-bottom:6px;padding:0;font-size:14px;font-weight:700}.crew{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.crew label{display:flex;align-items:center;gap:7px;min-height:47px;padding:4px 6px;border:1px solid #849281;background:#fffdf7;cursor:pointer;font-size:13px}.crew input{flex:none;width:17px;height:17px;margin:0;accent-color:#235640}.crew small{display:block;color:#4d5b50;font-size:11px}.crew label:has(:disabled){background:#e9ece3;cursor:default}.crew label:has(:checked){border-color:#235640;background:#dceadb}.crew label:has(:focus-visible),.mtoni button:focus-visible{outline:3px solid #763b19;outline-offset:2px}.demo-result{min-height:44px;color:#234b36;font-size:12px}.mtoni button{min-height:44px;padding:0 4px;border:0;background:transparent;color:#234b36;font:inherit;text-decoration:underline;cursor:pointer}.waiting-job{padding:11px 2px 10px;border-bottom:1px solid #a5ad9c}.mtoni h3{font-size:19px;line-height:1.15;margin-top:4px}.scope{margin-top:13px;color:#2b3f32;font-size:12px}.scope p{font-weight:700}.mtoni .done,.mtoni .up-next,.mtoni .amina-result,.mtoni .juma-result{display:none}.mtoni:has(.crew input:checked) :is(.initial,.waiting){display:none}.mtoni:has(.crew input:checked) :is(.done,.up-next),.mtoni:has(#mtoni-amina:checked) .amina-result,.mtoni:has(#mtoni-juma:checked) .juma-result{display:inline}.done{background:#dceadb;color:#234b36}
+</style>
+<main class="mtoni" aria-labelledby="mtoni-title">
+  <header class="mast"><strong>Mtoni Bicycle Depot</strong><small>Prototype</small></header>
+  <h1 id="mtoni-title">Repair queue</h1>
+  <div class="queue-head"><p>Before the shift starts</p><span>3 jobs</span></div>
+  <ol role="list" aria-label="Repairs in intake order">
+    <li class="lead-ticket">
+      <div class="lead-header">
+        <div class="ticket-line"><span>#041 · <time datetime="07:40">07:40</time></span><span class="flag initial">Next to assign</span><span class="flag done">Assigned</span></div>
+        <h2>Rear brake adjustment</h2>
+        <p class="bike">Blue commuter bike</p>
+      </div>
+      <form autocomplete="off">
+        <fieldset>
+          <legend>Assign job #041 to</legend>
+          <div class="crew">
+            <label><input type="radio" id="mtoni-amina" name="mechanic" value="amina"><span><strong>Amina</strong><small>Available</small></span></label>
+            <label><input type="radio" id="mtoni-juma" name="mechanic" value="juma"><span><strong>Juma</strong><small>Available</small></span></label>
+            <label><input type="radio" name="mechanic" value="neema" disabled><span><strong>Neema</strong><small>On a repair</small></span></label>
+            <label><input type="radio" name="mechanic" value="baraka" disabled><span><strong>Baraka</strong><small>Off shift</small></span></label>
+          </div>
+        </fieldset>
+        <div class="demo-result"><p><span class="initial">Unassigned</span><strong class="amina-result">Assigned to Amina</strong><strong class="juma-result">Assigned to Juma</strong></p><button type="reset">Reset demo</button></div>
+      </form>
+    </li>
+    <li class="waiting-job">
+      <div class="ticket-line"><span>#042 · <time datetime="07:50">07:50</time></span><span class="waiting">Waiting</span><span class="flag up-next">Next to assign</span></div>
+      <h3>Front tyre puncture</h3>
+      <p class="bike">Black city bike</p>
+    </li>
+    <li class="waiting-job">
+      <div class="ticket-line"><span>#043 · <time datetime="07:55">07:55</time></span><span>In repair · Neema</span></div>
+      <h3>Chain replacement</h3>
+      <p class="bike">Green cargo bike</p>
+    </li>
+  </ol>
+  <footer class="scope"><p>Friday release scope</p><span>Queue + assignment</span></footer>
+</main></html>
