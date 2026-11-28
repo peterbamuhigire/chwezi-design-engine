@@ -67,26 +67,6 @@ with size** via a stated **density ladder** — what drops out as the illustrati
 The ladder is what keeps a spot from being a muddy shrink of the hero (the illustration cousin of
 the naive-icon-downscale smell).
 
-### Critique a scene that loses its action
-
-1. **Compare the rough at its intended size, in greyscale.** Identify the gesture or contact
-   that tells the story and name what merges with it. Block broad light, middle and dark masses.
-   Simplify overlaps until the silhouette and the contact separate from the ground.
-2. **Check light and colour.** In a shaded scene, make the key light visible on the forms nearest
-   the action and on a corresponding shadow. Assign warm or cool roles to light and shade
-   when they help separate the subject from the ground.
-3. **Refine the focal edge, then the finish.** Sharpen the edge that explains the action and
-   soften competing edges. Leave grain, brush marks and incidental detail until that action
-   reads in the revised small proof. Compare the same size and crop before and after.
-
-Name the first visible defect, the correction and the evidence that it now reads. Check requested
-placements where they affect the gesture. Keep missing proofs unassessed. Apply the existing
-rights, provenance and accessibility checks before delivery.
-
-Concept input: 3DTotal.com (2009), *Digital Painting Techniques: Practical Techniques of Digital Art
-Masters*, Volume 1, Focal Press (Elsevier). Placement decisions also follow this engine’s
-composition and visual hierarchy skill.
-
 ---
 
 ## 4. Character / object construction rules

@@ -102,9 +102,6 @@ viewer could recognise as *yours* with the logo cropped off.
    Define the **density ladder**: what drops out as the illustration shrinks (a spot icon-scale
    illustration drops texture and background; the hero keeps them). See
    `references/illustration-system.md` §Spot vs scene.
-   When a supplied scene loses its action at the intended small size, use the
-   [scene critique sequence](references/illustration-system.md#critique-a-scene-that-loses-its-action)
-   to restore value separation and the focal contact before refining the finish.
 4. **Write character / object construction rules.** So any illustrator extends the set on-model:
    proportion system (head-to-body ratio, hand/foot treatment), **anatomy and joint logic** (how
    limbs bend, whether figures have faces and what the face language is), **diversity handled with
