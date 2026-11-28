@@ -3,6 +3,13 @@
 All notable changes to this engine are recorded here. Earlier changes are recorded in
 `docs/continuous-improvement/`, `docs/audits/` and the Git history.
 
+## [2026-11-29] - Art and design Kaizen
+
+- Runnable prototypes now check feedback, resulting state and recovery for blocked choices that matter to the learning question.
+- Recorded the illustration experiments and restored the original illustration and game-art guidance after mixed results.
+- Retired the portability exception for a Windows checkout path removed earlier from the Design Doctrine. The validator still rejects a newly introduced machine-specific path.
+- Recorded original and revised trial evidence and outstanding human review. [Cycle record](docs/kaizen/2026-11-28-art-design-kaizen/04-changes.md).
+
 ## [2026-11-08] - Design Studio Bible cross-check, light wave (Product Excellence 1.0.3, INFO-CHART-006)
 
 - Product Excellence Standard 1.0.2 to 1.0.3 (patch, wording only): a table of handoffs between the four child systems, a recall and supersession protocol for released outputs, and the Design Studio Bible note (type list superseded by the banned-font doctrine, proposed review weights recorded not adopted, controlled exceptions carry an expiry date).

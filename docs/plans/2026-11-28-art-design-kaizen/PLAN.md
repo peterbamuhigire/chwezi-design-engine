@@ -1,0 +1,12 @@
+# Design Engine art and design Kaizen plan
+
+The Design owner controls skill text and local records. The cycle lead controls case definitions, baseline and candidate renders, per-item measurements and human reviewer materials. Work in that order so the candidate cannot affect the baseline. The parent [quality gate](../../../governance/design-quality-gate.md) and [skill authoring standard](../../../governance/skill-authoring-standard.md) apply.
+
+| Order | Owned surface | Acceptance evidence | Recovery |
+|---|---|---|---|
+| 1 | Scope, baseline and findings under the cycle evidence directory | Fixed case briefs and baseline revision recorded. Existing checkout and dependency failures identified separately. Render, provenance and reviewer gaps explicit. | Repeat only a check whose input or environment changed. |
+| 2 | Existing interface process skill that owns an observed miss | User, task and evidence determine entry to visual design. Where applicable, the primary task has a short path and clear hierarchy, representative failure states, a device/network budget and an observable completion test. Compare against the same interface cases. | Revert the exact UX candidate if the target case fails to improve or a counter-metric regresses. |
+| 3 | Existing illustration reference and routed callers implicated by the art trial | Observed structure or critique improves on targeted cases. Inspect intended crops and smallest placements, including localised live text, alt text and rights records. Apply approval and copyright boundaries. | Revert the exact art candidate if the target case fails to improve or a counter-metric regresses. |
+| 4 | Release candidate and local evidence records | All documented validator paths are rerun, including known baseline failures. Generated plugin manifest agrees in a clean source copy. The cycle lead reviews the actual diff and records trial outcomes and human limits. | Preserve the baseline artefacts. Revert only the change that causes a regression. |
+
+The structural counter-metrics are the existing routing fixture results, skill contract and token lint, package size, font/provenance checks and the portability baseline. The trial counter-metrics include keyboard and accessible names, measured contrast, overflow, and the art asset provenance and alt text where applicable. The synthetic cases cannot establish participant success or art-direction approval. Human review and device/network evidence remain open until measured in scope.
