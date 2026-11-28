@@ -67,29 +67,21 @@ with size** via a stated **density ladder** — what drops out as the illustrati
 The ladder is what keeps a spot from being a muddy shrink of the hero (the illustration cousin of
 the naive-icon-downscale smell).
 
-### Placement proofs and critique
+### Critique a scene that loses its action
 
-1. **Compose in values.** Make small, greyscale layouts with grouped light, middle and dark
-   masses. Choose the arrangement that keeps the action or silhouette legible across the required
-   crop shapes. Reserve the clearest contrast for the subject or contact that carries meaning.
-2. **Set the lighting and palette.** For shaded work, state source direction, time or setting,
-   shadow direction and the temperature roles of lit and shaded colours. Look for agreement
-   across two separate forms and their cast shadow or visible light-facing planes. In a distant
-   setting, decide where atmospheric distance should reduce contrast. For deliberately flat art,
-   state that choice and keep depth and colour roles consistent across the set.
-3. **Choose edges and finish.** Keep a decisive edge at the gesture, expression or contact that
-   communicates the action. Merge or soften competing edges. Use the brush or texture treatment
-   only where it helps the material read and survives at the relevant size.
-4. **Review in placement.** Show the full image and each required crop at its actual display
-   size, including every separate tile in a set or head crop in an expression strip. Check the
-   action with and without colour. Recompose or simplify a failing derivative. Use the
-   montage to judge the family and the individual exports to judge each tile.
-5. **Repair in order.** Fix composition and value grouping first, then lighting and colour
-   relationships, then focal edges, texture and detail. Name the first visible defect, the
-   correction and the same-size proof that would show it worked. Keep missing proofs unassessed.
+1. **Compare the rough at its intended size, in greyscale.** Identify the gesture or contact
+   that tells the story and name what merges with it. Block broad light, middle and dark masses.
+   Simplify overlaps until the silhouette and the contact separate from the ground.
+2. **Check light and colour.** In a shaded scene, make the key light visible on the forms nearest
+   the action and on a corresponding shadow. Assign warm or cool roles to light and shade
+   when they help separate the subject from the ground.
+3. **Refine the focal edge, then the finish.** Sharpen the edge that explains the action and
+   soften competing edges. Leave grain, brush marks and incidental detail until that action
+   reads in the revised small proof. Compare the same size and crop before and after.
 
-Use these checkpoints in a commission or generation brief for drawn imagery. Apply the existing
-admissibility, rights, provenance and accessibility checks before delivery.
+Name the first visible defect, the correction and the evidence that it now reads. Check requested
+placements where they affect the gesture. Keep missing proofs unassessed. Apply the existing
+rights, provenance and accessibility checks before delivery.
 
 Concept input: 3DTotal.com (2009), *Digital Painting Techniques: Practical Techniques of Digital Art
 Masters*, Volume 1, Focal Press (Elsevier). Placement decisions also follow this engine’s

@@ -77,9 +77,10 @@ metadata:
    matrix in `references/fidelity-ladder.md`.
    For each wrong or blocked choice needed to answer the learning question, specify what the user
    sees, which record or status changes, and how they can recover. Agree or label any assumed
-   rule with the decision owner. For a runnable prototype, exercise one representative successful
-   choice and one blocked choice, then reset to the same starting state. Check the effective hit
-   area of labelled choices, visible keyboard focus and perceivable feedback on the target viewport.
+   rule with the decision owner. For a runnable prototype, exercise a representative successful
+   choice and any blocked choice relevant to the learning question. Reset to the same starting
+   state before repeating. Check the effective hit area of labelled choices, visible keyboard
+   focus and perceivable feedback on the target viewport.
    In a decision artefact that holds the build, put the requested decision, accountable owner and
    next checkpoint beside the recommendation so the reader can act from the first view.
 5. **Pair with research to test it.** The wireframe/prototype is the *stimulus*; route to
