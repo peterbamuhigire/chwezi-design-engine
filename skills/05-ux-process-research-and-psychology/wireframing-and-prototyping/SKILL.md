@@ -75,6 +75,13 @@ metadata:
    A click-through of lo-fi screens tests navigation; a hi-fi coded prototype tests feasibility and
    feel. Do not raise fidelity to add clicks you do not need — see the fidelity-vs-interactivity
    matrix in `references/fidelity-ladder.md`.
+   For each wrong or blocked choice needed to answer the learning question, specify what the user
+   sees, which record or status changes, and how they can recover. Agree or label any assumed
+   rule with the decision owner. For a runnable prototype, exercise one representative successful
+   choice and one blocked choice, then reset to the same starting state. Check the effective hit
+   area of labelled choices, visible keyboard focus and perceivable feedback on the target viewport.
+   In a decision artefact that holds the build, put the requested decision, accountable owner and
+   next checkpoint beside the recommendation so the reader can act from the first view.
 5. **Pair with research to test it.** The wireframe/prototype is the *stimulus*; route to
    `ux-research-and-usability-testing` to run the protocol (tasks, think-aloud, success criteria),
    then fold findings back as edits at the **same low fidelity** before climbing. Iterating cheap is
@@ -144,6 +151,9 @@ metadata:
   pair-with-research test plan. Not lorem — representative content throughout.
 
 ## References
+- Concept input for the prototype checkpoint: Jonathan Anderson, John McRee, Robb Wilson
+  and the EffectiveUI Team (2010), *Effective UI: The Art of Building Great User Experience
+  in Software*, O’Reilly Media.
 - `references/fidelity-ladder.md` — the five rungs (paper sketch → lo-fi → mid-fi greybox →
   hi-fi mockup → clickable/coded prototype): what each is *for*, when it is the right rung, what it
   cannot tell you, and the fidelity-vs-interactivity matrix.
